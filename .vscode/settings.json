@@ -2,6 +2,7 @@
   "files.autoSave": "onFocusChange",
   "[typescript]": {
     "editor.formatOnSave": true,
+    "editor.formatOnSaveMode": "modifications",
     "editor.codeActionsOnSave": {
       "source.removeUnusedImports": "always"
     }
