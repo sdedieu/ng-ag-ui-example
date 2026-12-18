@@ -91,7 +91,7 @@ export function connectChat(socket: Socket, features: ChatFeatures = {}) {
           const context: ResponseInput = state
             ? [{ role: 'user', content: JSON.stringify({ frontendState: state.state }) }] : [];
           const step = await streamResponse(socket, {
-            model: 'gpt-4o',
+            model: 'gpt-5.4-mini',
             instructions: getAgentInstructions(input.forwardedProps?.clientContext, {
               tools: !!features.tools,
               state: !!state,
