@@ -3,7 +3,7 @@ import { GenricFormStateService } from '../../shared/service/generic-form-state.
 import { DashboardStateService } from '../dashboard/dashboard.state';
 import { form } from '@angular/forms/signals';
 import { createCampaignSchema } from './create-campaign.schema';
-import { ChatStateService } from '../../shared/service/chat-state.service';
+import { ChatStateService } from 'ag-ui-chat';
 
 export interface BudgetChannel {
   id: string;

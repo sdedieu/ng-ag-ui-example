@@ -1,6 +1,6 @@
 import { computed, inject, Injectable, Injector, runInInjectionContext, signal } from '@angular/core';
 import { BaseEvent, EventType, Tool, ToolCallChunkEvent, ToolCallEndEvent } from '@ag-ui/client';
-import { ChatStateService } from '../../shared/service/chat-state.service';
+import { ChatStateService } from './chat-state.service';
 
 export interface RegisteredTool<TArgs extends object> extends Tool {
   parameters: Record<string, unknown>;

@@ -1,0 +1,12 @@
+/*
+ * Public API Surface of ag-ui-chat
+ */
+
+export * from './lib/provide-chat';
+export * from './lib/chat/chat';
+export * from './lib/chat/chat-working';
+export * from './lib/service/chat.service';
+export * from './lib/service/tool.service';
+export * from './lib/service/chat-state.service';
+export * from './lib/service/api.service';
+export * from './lib/models/message';

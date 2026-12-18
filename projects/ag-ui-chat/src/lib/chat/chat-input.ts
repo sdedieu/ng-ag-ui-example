@@ -1,3 +1,4 @@
+/// <reference types="dom-speech-recognition" />
 import {
   ChangeDetectionStrategy,
   Component,
@@ -10,7 +11,7 @@ import {
   signal,
 } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { Button } from '../../shared/ui/button/button';
+import { Button } from '../ui/button';
 
 const speechErrors: Record<string, string> = {
   'not-allowed': 'Microphone access was denied. Allow it in your browser settings and try again.',

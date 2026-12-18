@@ -14,6 +14,10 @@ The composition points are `projects/chat-backend/src/server.ts` and
 `projects/chat/src/app/app.config.ts`. The later-feature code is removed from
 the earlier lesson branches; the examples below explain how each step adds it.
 
+On `main`, the chat UI and its services live in the `projects/ag-ui-chat` library,
+shared by the `chat` and `supermarket-drive` apps. `provideChat({ apiUrl })` provides
+`ApiService`, `ToolService` and `ChatStateService` together; each app registers its own tools.
+
 ### 1. Streaming chat
 
 On the backend, start with:
@@ -48,7 +52,7 @@ ToolService,
 provideAppInitializer(registerAppTools),
 ```
 
-`features/chat/tools/index.ts` registers frontend tool definitions and callbacks.
+`projects/chat/src/app/features/chat-tools/index.ts` registers frontend tool definitions and callbacks.
 The run carries those definitions to the backend. Backend `tools.ts` executes
 tool calls through frontend acknowledgements, feeds results back to the model,
 and continues the same run. Frontend `tool.service.ts` invokes the registered

@@ -4,9 +4,9 @@ import {
   inject,
   signal,
 } from '@angular/core';
-import { ChatService } from './chat.service';
-import { ToolService } from './tool.service';
-import { Loading } from '../../shared/ui/loading/loading';
+import { ChatService } from '../service/chat.service';
+import { ToolService } from '../service/tool.service';
+import { Loading } from '../ui/loading';
 
 @Component({
   selector: 'chat-working',

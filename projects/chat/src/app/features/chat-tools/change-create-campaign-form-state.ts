@@ -1,5 +1,5 @@
 import { inject } from '@angular/core';
-import { CreateCampaignStateService } from '../../create-campaign/create-campaign.state';
+import { CreateCampaignStateService } from '../create-campaign/create-campaign.state';
 
 const percentage = {
   type: 'number',

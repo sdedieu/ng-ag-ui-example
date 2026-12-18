@@ -1,5 +1,5 @@
 import { inject } from '@angular/core';
-import { ToolService } from '../tool.service';
+import { ToolService } from 'ag-ui-chat';
 import { CHANGE_BACKGROUND_TOOL } from './change-background';
 import { ROUTER_NAVIGATE_TOOL } from './router-navigate';
 import { CHANGE_USER_SETTINGS_FORM_STATE_TOOL } from './change-user-settings-form-state';

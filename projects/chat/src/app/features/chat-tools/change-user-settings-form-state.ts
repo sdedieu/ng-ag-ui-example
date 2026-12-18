@@ -1,5 +1,5 @@
 import { inject } from '@angular/core';
-import { UserStateService } from '../../user-settings/user.state';
+import { UserStateService } from '../user-settings/user.state';
 
 type UserSettingsPatch = Parameters<UserStateService['set']>[0];
 

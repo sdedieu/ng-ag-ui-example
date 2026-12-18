@@ -1,5 +1,5 @@
 import { inject } from '@angular/core';
-import { AppearanceService } from '../../../shared/service/appearance.service';
+import { AppearanceService } from '../../shared/service/appearance.service';
 
 export const CHANGE_BACKGROUND_TOOL = {
   name: 'change_background',
