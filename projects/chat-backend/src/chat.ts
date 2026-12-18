@@ -83,7 +83,7 @@ export function connectChat(socket: Socket) {
         console.log('📩 User:', message.content);
 
         let step: AgentStep = await streamResponse(socket, {
-          model: 'gpt-4o',
+          model: 'gpt-5.4-mini',
           input: [{ role: 'user', content: message.content }],
           instructions: getAgentInstructions(
             input.forwardedProps?.clientContext,
