@@ -85,7 +85,7 @@ export function connectChat(socket: Socket, features: ChatFeatures = {}) {
         const respond = async (messages: ResponseInput, previousResponseId?: string) => {
 
           const step = await streamResponse(socket, {
-            model: 'gpt-4o',
+            model: 'gpt-5.4-mini',
             input: messages,
             instructions: getAgentInstructions(input.forwardedProps?.clientContext, {
 
