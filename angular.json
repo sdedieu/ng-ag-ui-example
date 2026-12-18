@@ -90,6 +90,84 @@
         }
       }
     },
+    "supermarket-drive": {
+      "projectType": "application",
+      "schematics": {},
+      "root": "projects/supermarket-drive",
+      "sourceRoot": "projects/supermarket-drive/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "projects/supermarket-drive/src/main.ts",
+            "tsConfig": "projects/supermarket-drive/tsconfig.app.json",
+            "assets": [
+              {
+                "glob": "**/*",
+                "input": "projects/supermarket-drive/public"
+              }
+            ],
+            "styles": [
+              "projects/supermarket-drive/src/styles.css"
+            ]
+          },
+          "configurations": {
+            "production": {
+              "budgets": [
+                {
+                  "type": "initial",
+                  "maximumWarning": "500kB",
+                  "maximumError": "1MB"
+                },
+                {
+                  "type": "anyComponentStyle",
+                  "maximumWarning": "4kB",
+                  "maximumError": "8kB"
+                }
+              ],
+              "outputHashing": "all"
+            },
+            "development": {
+              "optimization": false,
+              "extractLicenses": false,
+              "sourceMap": true
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "options": {
+            "port": 4202
+          },
+          "configurations": {
+            "production": {
+              "buildTarget": "supermarket-drive:build:production"
+            },
+            "development": {
+              "buildTarget": "supermarket-drive:build:development"
+            }
+          },
+          "defaultConfiguration": "development"
+        },
+        "test": {
+          "builder": "@angular/build:karma",
+          "options": {
+            "tsConfig": "projects/supermarket-drive/tsconfig.spec.json",
+            "assets": [
+              {
+                "glob": "**/*",
+                "input": "projects/supermarket-drive/public"
+              }
+            ],
+            "styles": [
+              "projects/supermarket-drive/src/styles.css"
+            ]
+          }
+        }
+      }
+    },
     "impots": {
       "projectType": "application",
       "schematics": {},

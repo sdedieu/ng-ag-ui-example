@@ -9,11 +9,13 @@ import { connectSharedState } from './shared-state';
 
 const app = express();
 const PORT = 3000;
+// chat (4200) and supermarket-drive (4202) share this backend.
+const origin = ['http://localhost:4200', 'http://localhost:4202'];
 
 // ✅ Enable CORS
 app.use(
   cors({
-    origin: 'http://localhost:4200',
+    origin,
     methods: ['GET', 'POST', 'PUT', 'DELETE'],
     credentials: true,
   }),
@@ -23,7 +25,7 @@ const httpServer = createServer(app);
 
 const io = new Server(httpServer, {
   cors: {
-    origin: 'http://localhost:4200',
+    origin,
   },
 });
 

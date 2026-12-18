@@ -10,13 +10,17 @@
     "chat:build": "ng build chat",
     "chat:watch": "ng build chat --watch --configuration development",
     "chat:test": "ng test chat",
+    "supermarket-drive:start": "ng serve supermarket-drive",
+    "supermarket-drive:build": "ng build supermarket-drive",
+    "supermarket-drive:watch": "ng build supermarket-drive --watch --configuration development",
+    "supermarket-drive:test": "ng test supermarket-drive",
     "impots:start": "ng serve impots",
     "impots:build": "ng build impots",
     "impots:watch": "ng build impots --watch --configuration development",
     "impots:test": "ng test impots",
     "impots:generate": "node projects/impots/tools/generate-pages.mjs",
     "all:dev": "concurrently --kill-others \"npm run chat:start\" \"npm run backend:build && npm run backend:start\"",
-    "all:build": "npm run chat:build && npm run impots:build && npm run backend:build"
+    "all:build": "npm run chat:build && npm run supermarket-drive:build && npm run impots:build && npm run backend:build"
   },
   "private": true,
   "dependencies": {
