@@ -1,0 +1,610 @@
+/* Styles of the official simulator (styles_menu.css then styles.css), image paths moved to /gfx. */
+.menuPrincipal { 
+	font-size : 12pt; 
+	font-family : arial, geneva, helvetica, sans-serif;
+	color : #FFFFFF;
+	text-align : center;
+	vertical-align : middle;
+}
+.menuPrincipalActif { 
+	font-size : 12pt; 
+	font-family : arial, geneva, helvetica, sans-serif;
+	color : #FFFFFF;
+	text-align : center;
+	vertical-align : middle;
+	font-weight : bold;
+}
+.menuSecondaire { 
+	font-size : 10pt; 
+	font-family : arial, geneva, helvetica, sans-serif;
+	color : #000000;
+	background-color : #DFDFDF;
+	text-align : left;
+	vertical-align : middle;
+	font-weight : bold;
+}
+.menuSecondaireActif { 
+	font-size : 10pt; 
+	font-family : arial, geneva, helvetica, sans-serif;
+	color : #CC9900;
+	background-color : #DFDFDF;
+	text-align : left;
+	vertical-align : middle;
+	font-weight : bold;
+}
+.menuDeroulant { 
+	font-size : 8pt; 
+	font-family : arial, geneva, helvetica, sans-serif;
+	color : #E6E6E6;
+	background-color : #1F5082;
+	text-align : left;
+	vertical-align : middle;
+}
+.aide0 { 
+	font-size : 8pt; 
+	font-family : arial, geneva, helvetica, sans-serif;
+	color : #000000;
+	text-align : left;
+}
+.menuTertiaire { 
+	font-size : 11pt; 
+	font-family : arial, geneva, helvetica, sans-serif;
+	color : #000000;
+	text-align : left;
+	vertical-align : middle;
+	font-weight : bold;
+}
+.interPara { 
+	line-height : 30px;
+}
+.interLigne { 
+	line-height : 12px;
+}
+.fondMenu { 
+	background-color : #1F5082;
+}
+.titrePara { 
+	font-size : 11pt; 
+	font-family : arial, geneva, helvetica, sans-serif;
+	color : #000000;
+	text-align : left;
+	font-weight : bold;
+}
+.sousTitrePara { 
+	font-size : 10pt; 
+	font-family : arial, geneva, helvetica, sans-serif;
+	color : #000000;
+	text-align : left;
+	font-weight : bold;
+}
+.texte12Blanc
+{ 
+	font-size : 12pt; 
+	font-family : arial, geneva, helvetica, sans-serif;
+	color : #FFFFFF;
+	background-color : #000000;
+}
+.rouge
+{ 
+	color : #FF0000;
+}
+.titre
+{ 
+	font-size : 12pt; 
+	font-family : arial, geneva, helvetica, sans-serif;
+	color : #FF9900;
+}
+.texte9b
+{ 
+	font-size : 9pt; 
+	font-family : arial, geneva, helvetica, sans-serif;
+	color : #000000;
+	background-color : #DDDDDD;
+}
+.texte
+{ 
+	font-size : 10pt; 
+	font-family : arial, geneva, helvetica, sans-serif;
+	color : #FFFFFF;
+}
+.titre0N
+{ 
+	font-size : 12pt; 
+	font-family : arial, geneva, helvetica, sans-serif;
+	color : #000000;
+	font-weight : bold
+}
+.listing
+{ 
+	font-size : 9pt; 
+	font-family : arial, geneva, helvetica, sans-serif;
+	color : #000000;
+}
+.sansserif
+{ 
+	font-family : arial, geneva, helvetica, sans-serif;
+}
+.menu00
+{ 
+	font-size : 9pt; 
+	font-family : arial, geneva, helvetica, sans-serif;
+	color : #FFFFFF;
+}
+div#menugauche 
+{
+	position:fixed;
+	overflow:auto;
+	left:0px;
+	width:150px;
+	bottom:0px;
+	top:0px;
+}
+div#menudroite
+{
+	position:fixed;
+	overflow:auto;
+	left:160px;
+	top:0px;
+	bottom:0px;
+	right:0px;
+	outline:none;
+}
+
+B		{ font-weight: bold; }
+STRONG	{ font-weight: bold; }
+A { text-decoration:none; cursor: pointer }
+A:visited {color: #1A7AAC;}
+A:link {color:#1A7AAC ;}
+A:active {color: #1A7AAC;}
+TD 			{ font: 10pt sans-serif; color: black;}
+BODY		{ font: 10pt sans-serif; color: black; }
+UL		{ margin:10px; padding:0px;}
+OL		{
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+	list-style: none;
+}
+INPUT {
+ padding:3px;
+ border:1px solid #bbb;
+ border-radius:1px;
+ box-shadow:1px 1px 2px #ccc inset;
+ } 
+.texte		{ font: 10pt sans-serif; color: black;}
+.texteGris	{ font: 10pt sans-serif; color: #9E9E9E;}
+.textePerso { font:  9pt sans-serif; color: #6B6B6B;}
+.textGris	{ font:  9pt sans-serif; color: #666666;}
+.textBleu	{ font: 10pt sans-serif; color: #1A7AAC;}
+.txtPart       { color: #0B6BA8;}
+.txtPro		{ color: #EF7E1C;}
+.txtDoc		{ color: #2E9CDB;}
+.txtCol		{ color: #B05EDE;}
+.texteEnteteNav { font: 9pt sans-serif; color : #1F5082; }
+.fondNavinact	{ font: 9pt sans-serif; color: black; background-color: #1A7AAC; }
+.fondNavinact2	{ font: 9pt sans-serif; color: white; background-color: #8CBCD5; }
+.fondNavpart	{ font: 9pt sans-serif; color: white; background-color: #84BA39; }
+.fondNavpart2	{ font: 9pt sans-serif; color: white; background-color: #C1DC9C; }
+.fondNavpro		{ font: 9pt sans-serif; color: white; background-color: #EF7E1C; }
+.fondNavpro2	{ font: 9pt sans-serif; color: white; background-color: #F7BE8D; }
+.fondNavcol		{ font: 9pt sans-serif; color: white; background-color: #B05EDE; }
+.fondNavcol2	{ font: 9pt sans-serif; color: white; background-color: #D7AEEE; }
+.fondNavdoc		{ font: 9pt sans-serif; color: white; background-color: #2E9CDB; }
+.fondNavdoc2	{ font: 9pt sans-serif; color: white; background-color: #96CDED; }
+.fondGris		{ background-color:#9E9E9E;}
+.fondLog		{ background-color: #98C3DA; }
+.chemin 			 { font: 10pt sans-serif; color: #1F5082; font-weight: bold; }
+.rechercheDetaillee1 { font:  9pt sans-serif; color: #1A7AAC; }
+.rechercheDetaillee2 { font:  9pt sans-serif; color: #2C5C8A; }
+.bgPro {background-color:#EF7D1C;}
+.bgPart {background-color:#84BA39;}
+.bgCommonSuperDark		{background-color:#1F5082;}
+.bgCommonDark			{background-color:#1A7AAC;}
+.bgCommonMedium 		{background-color:#98C3DA;}
+.bgCommonLight			{background-color:#C6DEEA;}
+.bgCommonSuperLight		{background-color:#E8F1F7;}
+.bgCommonLightPart             {background-color:#BBDDF1;}
+.bgCommonMediumPart            {background-color:#65A8D1;}
+.bgPartMedium                  {background-color:#65A8D1;}
+.bgCommonDarkPart              {background-color:#0B6BA8;}
+.bgCommonPerso		{background-color:#C7D3E0;}
+.fgCommonSuperDark	{color:#1F5082;}
+.fgCommonDark		{color:#1A7AAC;}
+.fgCommonMedium 	{color:#98C3DA;}
+.fgCommonLight		{color:#C6DEEA;}
+.txtWhite {color:white;}
+.txt8point {font: 9pt sans-serif; }
+.lien1		{ font: 9pt sans-serif; color: #1A7AAC; font-weight: bold; }
+.lienPlan	{ font: 9pt sans-serif; color: black; }
+.lienPerso	{ font: 9pt sans-serif; color: #1F5082; font-weight: bold;}
+.calDatePerso {font:9pt sans-serif; color:white; background-color:#1F5082; text-align: right; height:16px;}
+.glossaire {font: 12pt sans-serif; color: #1A7AAC; font-weight: bold;}
+A:hover.glossaire {font: 12pt sans-serif; color: white; font-weight: bold;}
+.titrePagePro {font:9pt sans-serif; color:#EF7D1C;}
+.calNomMoisParticuliers {font:9pt sans-serif; color:#86BA38; margin-left:15px;}
+.calNomMoisProfessionnels {font:9pt sans-serif; color:#EF7D1C; margin-left:15px;}
+.calDateParticuliers {	font: 9pt sans-serif; color: white; background-color: #86BA38; text-align: right; height: 16px;}
+.calDateProfessionnels {font: 9pt sans-serif; color: white; background-color: #EF7D1C; text-align: right; height: 16px;}
+.calDateDocumentation {	font: 9pt sans-serif; color: white; background-color: #1A7AAC; text-align: right; height: 16px;}
+.calDateSimpleDocumentation {font:9pt sans-serif; color: #1A7AAC; text-align: right;}
+.calEvenementParticuliers {	font: 9pt sans-serif; color:#86BA38;}
+.calEvenementProfessionnels{font: 9pt sans-serif; color:#EF7D1C;}
+.calEvenementDocumentation {font: 9pt sans-serif; color:#1A7AAC;}
+.blocTitreParticuliers {	font: 9pt sans-serif; color:white; background-color:#86BA38; font-weight:bold; padding-left:8px;}
+.blocSoustitreParticuliers {font: 9pt sans-serif; color:#86BA38; padding-left:8px; height:32px; vertical-align:top; background-image: url('/gfx/bac_bluedots_spaced.gif');}
+.blocTitreProfessionnels {	font: 9pt sans-serif; color:white; background-color:#EF7D1C; font-weight:bold; padding-left:8px;}
+.blocSoustitreProfessionnels {font:9pt sans-serif; color:#EF7D1C; padding-left:8px; height:32px; vertical-align:top; background-image: url('/gfx/bac_bluedots_spaced.gif');}
+.blocActu {font:9pt sans-serif; color:black;}
+.breveTitreParticuliers {	font: 9pt sans-serif; color: #86BA38;}
+.breveTitreProfessionnels {	font: 9pt sans-serif; color: #EF7D1C;}
+.bgneutral {background-color:#1A7AAC;}
+.microfont {font:1px sans-serif;}
+.formLabel {font:9pt sans-serif; color:#1A7AAC; font-weight:bold;}
+.correspondant {font-size:9pt; color:#1F5082}
+.adresse {font-size:9pt; color:#1A7AAC}
+.telephone {font-size:9pt; color:#808080}
+.titrePagePart {font:9pt sans-serif;}
+.fondTraitPart { background-color: #C1DC9C; }
+.lienSoul { font : 10pt sans-serif; color: #1A7AAC; text-decoration: underline; }
+.formLabel {font:8pt sans-serif; color:#1A7AAC; font-weight:bold;}
+.erreur { font: 10pt sans-serif; color: red; }
+.logNom { font: 10pt sans-serif; color: #1F5082; font-weight: bold; }
+.popDateSepare {font:8pt sans-serif; color:#1A7AAC; font-weight:bold;background-color:#C6DEEA; padding-left:16px; }
+.popDate {font:8pt sans-serif; color:#1A7AAC; padding-left:16px; font-weight:bold; padding-top:4px;}
+.popTitreEvenement {font-weight:bold; font-style:italic; }
+.popEvenement {font:8pt sans-serif; color:#1A7AAC; padding-left:16px; padding-top:8px; padding-bottom:8px;}
+.table1 { border-spacing: 0px; width: 100%; }
+.table1 TD { padding: 2px; border: 0px; }
+.table1 TD .police2 { font-size:x-small; }
+.table2 { border-spacing: 0px; width: 100%; }
+.table2 TD { padding: 0; border: 0px; }
+#overlay{ 
+	position:fixed;
+	z-index:999;
+	top:0px;
+	left:0px;
+	width:100%;
+	height:100%;
+	background-color:#000;
+	opacity:0.7;
+	filter: alpha(opacity=70);
+	display: none; }
+#msgBox{ border:1px solid #000;max-width: 600px;min-width: 400px;z-index:1000;background:#f2f2e9; }
+#msgBoxContent{ cursor:default;padding:20px 0;margin:0px 20px;font-family:Arial, Tahoma, Sans serif;font-size:12px;text-align:left; }
+#msgBox .header{ text-align:center;font-weight: bold;margin:10px 0; }
+#msgBox .contenu { text-align: justify; }
+#msgBox .msgBoxZoneBtn{ text-align:center;margin:10px 0; }
+#msgBox .msgBoxZoneBtn input{ border:1px solid #000;height:25px;width:101px;outline : 1px dotted #000; }
+input.recherche { color: grey;width: 60px; }
+input.recherche2 { width: 60px; }
+.policesmall { font-size:x-small; }
+.resultatmsg { text-align: justify; }
+.quatrepoints { padding-top: 13px; }
+.italique { font-style: italic; }
+.souligne { text-decoration: underline; }
+.normale { font-weight: normal; }
+
+.seuil td, .seuil th, .citeTab td, .citeTab th {
+   border: 1px solid black;
+}
+
+.bareme {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.bareme td, .bareme th {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.bareme tr:nth-child(even){ 
+  background-color: #f2f2f2;
+}
+
+.bareme tr:hover {
+  background-color: #ddd;
+}
+
+.bareme th {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: left;
+  color: white;
+}
+
+.baremeBleu {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.baremeBleu th {
+	background-color:#8CBCD5;
+}
+
+.libelleCodeRevenu {
+    padding: 0em 1em;
+}
+
+.boiteSaisie {
+	text-align: center;
+}
+
+.complementLibelle {
+	float: right;
+}
+
+.aligner-droite {
+	text-align: right;
+}
+
+.libelleCodeRevenuIndent {
+	padding: 0em 2em;
+}
+
+.ligneQuatreCases {
+	margin-right: 2em;
+	margin-left: 4em;
+}
+
+.largeurMinimumCase {
+	display: inline-block;
+	min-width: 30px;
+}
+
+.rechercher-btn{
+ width: 20px;
+  padding: 0px;
+  margin-left: -2px;
+}
+
+.pos-absolute-left-10000 {
+  position: absolute;
+  left: -10000px;
+}
+
+/* Classes utilitaires */
+
+/* display */ 
+.display-block {
+  display: block;
+}
+
+.display-none {
+  display: none;
+}
+
+/* position */
+.pos-absolute {
+  position: absolute;
+}
+
+.top-neg-100-px {
+  top: -100px;
+}
+
+.top-neg-1000-px {
+  top: -1000px;
+}
+
+.left-neg-10000 {
+  left: -10000px;
+}
+
+/* width */
+.width-100 {
+  width: 100%;
+}
+
+.width-12 {
+  width: 12%;
+}
+
+/* height */
+.height-100 {
+  height: 100%;
+}
+
+/* whitespace */ 
+.white-space-nowrap {
+  white-space: nowrap;
+}
+
+/* vertical-align */
+.vertical-align-middle {
+  vertical-align: middle;
+}
+
+
+/* Padding */ 
+.p0 {
+  padding: 0;
+}
+
+.p-5px {
+  padding: 5px;
+}
+
+.padding-left-5px {
+  padding-left: 5px;
+}
+
+.padding-left-10px {
+  padding-left: 10px;
+}
+
+.padding-left-20px {
+  padding-left:20px;
+}
+
+.padding-left-30px {
+  padding-left: 30px;
+}
+
+.padding-bottom-10px {
+  padding-bottom: 10px;
+}
+
+.padding-top-10px {
+  padding-top: 10px;
+}
+
+.py-20px {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.px-0 {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* margin */
+
+.m0 {
+  margin: 0;
+}
+
+.margin-left-5em {
+  margin-left: 5em;
+}
+
+.margin-left-15px {
+  margin-left: 15px;
+}
+
+.margin-left-30px {
+  margin-left: 30px;
+}
+
+.margin-right-3em {
+  margin-right: 3em;
+}
+
+.mb-10px {
+  margin-bottom: 10px;
+}
+
+.mt-30px {
+  margin-top: 30px;
+}
+
+.mt-50px {
+  margin-top: 50px;
+}
+
+.mx-0 {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.my-10px {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.my-20px {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+/* float */
+
+.float-right {
+    float: right;
+}
+
+/* text-align */
+
+.text-justify {
+  text-align: justify;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+/* list-style */
+
+.list-none {
+  list-style-type: none;
+}
+
+/* background-color */
+
+.bg-gray {
+  background-color: #BEBEBE;
+}
+
+.bg-light-blue {
+  background-color: #e6f0ff;
+}
+
+/* border */
+
+.border-solid {
+  border-style: solid;
+}
+
+.border-outset {
+  border-style: outset;
+}
+
+.border-md-gray {
+  border-color: #999;
+}
+
+.border-black {
+  border-color: black;
+}
+
+.border-1px {
+  border-width: 1px;
+}
+
+.border-collapse {
+  border-collapse: collapse;
+}
+
+/* overflow */
+.overflow-hidden {
+  overflow: hidden;
+}
+
+/* line-height */
+.lineheight-4em {
+  line-height: 4em;
+}
+
+.lineheight-2em {
+  line-height: 2em;
+}
+
+/* font-size */
+.font-size-8pt {
+  font-size: 8pt;
+}
+
+/* font-style */
+.font-italic {
+  font-style: italic;
+}
+
+/* Boîte de message de l'original, créée par init() dans calc.js. */
+#msgBox {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}

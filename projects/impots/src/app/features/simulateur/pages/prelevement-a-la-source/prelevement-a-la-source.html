@@ -1,0 +1,366 @@
+<div class="width-100 height-100" id="pagePas">
+            <form id="formPas" novalidate="" (submit)="$event.preventDefault()">
+                <p class="pos-absolute top-neg-100-px">
+                    
+                </p>
+
+                <table role="presentation" width="90%" border="0">
+                    <tbody><tr>
+                        <td>
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tbody><tr>
+                                    <td valign="top" width="1%"><img alt="" src="gfx/puc_target_part.gif" width="10" height="11"></td>
+
+                                    <td>
+                                        <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                                            <tbody><tr>
+                                                <td width="1%" class="white-space-nowrap">
+                                                    <span class="titre">
+                                                        <span class="fgCommonDark">
+                                                            CALCUL DE L'IMPÔT 2027 SUR LES REVENUS 2026
+                                                        </span>
+                                                    </span>
+                                                </td>
+
+                                                <td valign="bottom">
+                                                    <table role="presentation" width="100%" border="0">
+                                                        <tbody><tr>
+                                                            <td height="0" background="gfx/fil_dots_common_medium.gif"></td>
+                                                        </tr>
+                                                    </tbody></table>
+                                                </td>
+                                            </tr>
+                                        </tbody></table> <br>
+
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                            <tbody><tr>
+                                                <td height="24">
+                                                    <span class="titrePagePart">
+                                                        Modèle complet
+                                                    </span>
+                                                </td>
+                                            </tr>
+                                        </tbody></table>
+
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                                            <tbody><tr>
+                                                <td height="1" class="bgCommonMediumPart"></td>
+                                            </tr>
+                                        </tbody></table>
+
+                                        <p></p>
+                                    </td>
+                                </tr>
+                            </tbody></table>
+
+                            <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                                <tbody><tr>
+                                    <td class="white-space-nowrap" width="1%"><img alt="" src="gfx/puc_target_part.gif" width="10" height="11"></td>
+
+                                    <td colspan="4">
+                                        <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                                            <tbody><tr>
+                                                <td width="1%" class="white-space-nowrap">
+                                                    <span class="titre">
+                                                        <span class="fgCommonDark">VOS REVENUS</span>
+                                                    </span>
+                                                </td>
+
+                                                <td>
+                                                    <table role="presentation" width="100%" border="0">
+                                                        <tbody><tr>
+                                                            <td height="0" background="gfx/fil_dots_common_medium.gif">
+                                                            </td>
+                                                        </tr>
+                                                    </tbody></table>
+                                                </td>
+                                            </tr>
+                                        </tbody></table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td colspan="4"></td>
+                                </tr>
+
+                                <tr>
+                                    <td colspan="5"><a name="salaires" id="salaires"></a></td>
+                                </tr>
+
+                                <tr>
+                                    <td class="white-space-nowrap" valign="top" height="23"><img alt="" src="gfx/puc_target_part.gif" width="10" height="11"></td>
+
+                                    <td class="bgCommonDarkPart" colspan="3" height="23"><strong><span class="titre"><span class="txtWhite" id="titrePrelSource">Prélèvement à
+                                                    la source</span></span></strong>
+                                        <a class="aide-regularisation_pas" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/regularisation_pas.html" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/regularisation_pas.html', 500, 350)"><img src="gfx/puce_aide_part.gif" alt="Page d'aide réduction pas - Nouvelle fenêtre" title="Page d'aide Réductions pas - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle"></a>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td align="right"></td>
+
+                                    <td class="bgCommonLightPart" colspan="4">
+                                        <table role="presentation" border="0" width="100%" cellpadding="0" cellspacing="0">
+                                            <tbody><tr align="center">
+                                                <td>&nbsp;</td>
+
+                                                <td width="30"></td>
+
+                                                <td width="100" valign="middle"><strong>Déclarant 1</strong></td>
+
+                                                <td width="30"></td>
+
+                                                <td width="100" valign="middle"><strong>Déclarant 2</strong></td>
+
+                                                <td width="30"></td>
+                                            </tr>
+
+                                            <tr>
+                                                <td colspan="9" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif">
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td>&nbsp;</td>
+                                            </tr>
+
+                                            <tr class="bgCommonSuperLightPart">
+                                                <td>
+                                                  <span id="pasDejaPaye">
+                                                    <strong>
+                                                      Prélèvement à la source déjà payé :
+                                                    </strong>
+                                                  </span>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                  <span id="retenueALaSource">
+                                                    - retenue à la source sur les salaires et pensions
+                                                  </span>
+                                                </td>
+
+                                                <td width="25" class="libelleCodeRevenu">
+                                                  <strong>
+                                                    <span id="HV8">8HV</span>
+                                                  </strong>
+                                                </td>
+
+                                                <td>
+                                                    <input title="8HV" id="B8HV" type="text" size="8" aria-labelledby="case HV8 pasDejaPaye retenueALaSource pause" data-field="prelevementSource._8HV" [field]="form.prelevementSource._8HV">
+                                                </td>
+
+                                                <td width="25" class="libelleCodeRevenu">
+                                                    <strong>
+                                                        <span id="IV8">
+                                                            8IV
+                                                        </span>
+                                                    </strong>
+                                                </td>
+
+                                                <td>
+                                                    <input title="8IV" id="B8IV" type="text" size="8" aria-labelledby="case IV8 pasDejaPaye retenueALaSource dec2 pause" data-field="prelevementSource._8IV" [field]="form.prelevementSource._8IV">
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td colspan="9" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif">
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td>
+                                                    <span id="acomptesIR">
+                                                        - acomptes d'impôt sur le revenu
+                                                    </span>
+                                                </td>
+
+                                                <td width="25" class="libelleCodeRevenu">
+                                                    <strong>
+                                                        <span id="HW8">8HW</span>
+                                                    </strong>
+                                                </td>
+
+                                                <td>
+                                                    <input title="8HW" id="B8HW" type="text" size="8" aria-labelledby="case HW8 pasDejaPaye acomptesIR pause" data-field="prelevementSource._8HW" [field]="form.prelevementSource._8HW">
+                                                </td>
+
+                                                <td width="25" class="libelleCodeRevenu"><strong><span id="IW8">8IW</span></strong></td>
+
+                                                <td><input title="8IW" id="B8IW" type="text" size="8" aria-labelledby="case IW8 pasDejaPaye acomptesIR dec2 pause" data-field="prelevementSource._8IW" [field]="form.prelevementSource._8IW">
+                                                </td>
+
+                                            </tr>
+                                            <tr>
+                                                <td colspan="9" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif">
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td>
+                                                    <span id="acomptesPS">
+                                                        - acomptes de prélèvements sociaux à 17,2 %
+                                                    </span>
+                                                </td>
+
+                                                <td width="25" class="libelleCodeRevenu">
+                                                    <strong>
+                                                        <span id="HX8">8HX</span>
+                                                    </strong>
+                                                </td>
+
+                                                <td><input title="8HX" id="B8HX" type="text" size="8" aria-labelledby="case HX8 pasDejaPaye acomptesPS pause" data-field="prelevementSource._8HX" [field]="form.prelevementSource._8HX"></td>
+
+                                                <td width="25" class="libelleCodeRevenu">
+                                                    <strong>
+                                                        <span id="IX8">8IX</span>
+                                                    </strong>
+                                                </td>
+
+                                                <td><input title="8IX" id="B8IX" type="text" size="8" aria-labelledby="case IX8 pasDejaPaye acomptesPS dec2 pause" data-field="prelevementSource._8IX" [field]="form.prelevementSource._8IX">
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td>
+                                                    <span id="acomptesPS">
+                                                        - acomptes de prélèvements sociaux à 18,6 %
+                                                    </span>
+                                                </td>
+
+                                                <td width="25" class="libelleCodeRevenu">
+                                                    <strong>
+                                                        <span id="HU8">8HU</span>
+                                                    </strong>
+                                                </td>
+
+                                                <td><input title="8HU" id="B8HU" type="text" size="8" aria-labelledby="case HU8 pasDejaPaye acomptesPS pause" data-field="prelevementSource._8HU" [field]="form.prelevementSource._8HU"></td>
+
+                                                <td width="25" class="libelleCodeRevenu">
+                                                    <strong>
+                                                        <span id="IX8">8IU</span>
+                                                    </strong>
+                                                </td>
+
+                                                <td><input title="8IU" id="B8IU" type="text" size="8" aria-labelledby="case IU8 pasDejaPaye acomptesPS dec2 pause" data-field="prelevementSource._8IU" [field]="form.prelevementSource._8IU">
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td colspan="9" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                            </tr>
+
+                                            <tr>
+                                                <td>&nbsp;</td>
+                                                <td colspan="15" class="bgCommonLightPart"></td>
+                                            </tr>
+
+                                            <tr class="bgCommonSuperLightPart">
+                                                <td>
+                                                    <span id="regularisationsDejaObtenues">
+                                                        <strong>Régularisations déjà obtenues :</strong>
+                                                    </span>
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td>
+                                                  <span id="regularisationsIR">- impôt sur le revenu</span>
+                                                </td>
+
+                                                <td width="25" class="libelleCodeRevenu">
+                                                    <strong>
+                                                        <span id="HY8">8HY</span>
+                                                    </strong>
+                                                </td>
+
+                                                <td>
+                                                    <input title="8HY" id="B8HY" type="text" size="8" aria-labelledby="case HY8 titrePrelSource regularisationsDejaObtenues regularisationsIR pause" data-field="prelevementSource._8HY" [field]="form.prelevementSource._8HY">
+                                                </td>
+
+                                                <td width="25" class="libelleCodeRevenu">
+                                                    <strong>
+                                                        <span id="IY8">8IY</span>
+                                                    </strong>
+                                                </td>
+
+                                                <td><input title="8IY" id="B8IY" type="text" size="8" aria-labelledby="case IY8 titrePrelSource regularisationsDejaObtenues regularisationsIR dec2 pause" data-field="prelevementSource._8IY" [field]="form.prelevementSource._8IY">
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td colspan="9" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                            </tr>
+
+                                            <tr>
+                                                <td>
+                                                    <span id="regularisationsPS">
+                                                        - prélèvements sociaux
+                                                    </span>
+                                                </td>
+
+                                                <td width="25" class="libelleCodeRevenu">
+                                                    <strong>
+                                                        <span id="HZ8">8HZ</span>
+                                                    </strong>
+                                                </td>
+
+                                                <td>
+                                                    <input title="8HZ" id="B8HZ" type="text" size="8" aria-labelledby="case HZ8 titrePrelSource regularisationsDejaObtenues regularisationsPS pause" data-field="prelevementSource._8HZ" [field]="form.prelevementSource._8HZ">
+                                                </td>
+
+                                                <td width="25" class="libelleCodeRevenu">
+                                                    <strong>
+                                                        <span id="IZ8">8IZ</span>
+                                                    </strong>
+                                                </td>
+
+                                                <td>
+                                                    <input title="8IZ" id="B8IZ" type="text" size="8" aria-labelledby="case IZ8 titrePrelSource regularisationsDejaObtenues regularisationsPS dec2 pause" data-field="prelevementSource._8IZ" [field]="form.prelevementSource._8IZ">
+                                                </td>
+
+                                            </tr>
+                                        </tbody></table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td colspan="4">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                            <tbody><tr>
+                                                <td class="bgCommonDarkPart" valign="bottom">
+                                                    <img alt="" src="gfx/coi_bg_recherche_part.gif" class="display-block" width="132" height="24">
+                                                </td>
+
+                                                <td class="bgCommonDarkPart" align="right">
+                                                    <a class="page-precedente" href="#" (click)="nav.previous($event)">
+                                                        <img alt="page précédente‌" title="page précédente‌" src="gfx/bt_retour_part.gif" width="90" height="24" border="0">
+                                                    </a>
+                                                </td>
+
+                                                <td class="bgCommonDarkPart" align="right">
+                                                    <a class="suitePAS" href="#" (click)="nav.next($event)"><img alt="page suivante‌" title="page suivante‌" src="gfx/bt_suite_part.gif" width="90" height="24" border="0">
+                                                    </a>
+                                                </td>
+
+                                                <td class="bgCommonDarkPart" valign="top" align="right">
+                                                    <img alt="" src="gfx/coi_hd_dark_part.gif" width="29" height="20" border="0">
+                                                </td>
+                                            </tr>
+                                        </tbody></table>
+                                    </td>
+                                </tr>
+                            </tbody></table>
+                        </td>
+                    </tr>
+                </tbody></table>
+            </form>
+        </div>

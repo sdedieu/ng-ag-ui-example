@@ -36,6 +36,12 @@
       "path": "./projects/chat/tsconfig.spec.json"
     },
     {
+      "path": "./projects/impots/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/impots/tsconfig.spec.json"
+    },
+    {
       "path": "./projects/ag-ui-chat/tsconfig.lib.json"
     },
     {

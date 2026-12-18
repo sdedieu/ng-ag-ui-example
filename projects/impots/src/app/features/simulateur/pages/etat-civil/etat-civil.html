@@ -1,0 +1,828 @@
+<div class="width-100 height-100" id="p01">
+            <form id="form1" novalidate="" (submit)="$event.preventDefault()">
+                <p class="pos-absolute top-neg-100-px">
+                    
+                </p>
+
+                <table role="presentation" width="90%" border="0">
+                    <tbody><tr>
+                        <td>
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tbody><tr>
+                                    <td valign="top" width="1%">
+                                        <img alt="" src="gfx/puc_target_part.gif" width="10" height="11">
+                                    </td>
+
+                                    <td>
+                                        <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                                            <tbody><tr>
+                                                <td width="1%" class="white-space-nowrap">
+                                                  <span class="titre">
+                                                    <span class="fgCommonDark">
+                                                      CALCUL DE L'IMPÔT 2027 SUR LES REVENUS 2026
+                                                    </span>
+                                                  </span>
+                                                </td>
+
+                                                <td valign="bottom">
+                                                    <table role="presentation" width="100%" border="0">
+                                                        <tbody><tr>
+                                                            <td height="0" background="gfx/fil_dots_common_medium.gif"></td>
+                                                        </tr>
+                                                    </tbody></table>
+                                                </td>
+                                            </tr>
+                                        </tbody></table> <br>
+
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                            <tbody><tr>
+                                                <td height="24"><span class="titrePagePart">Modèle complet</span>
+                                                </td>
+                                            </tr>
+                                        </tbody></table>
+
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                                            <tbody><tr>
+                                                <td height="1" class="bgCommonMediumPart"></td>
+                                            </tr>
+                                        </tbody></table>
+
+                                        <p>
+                                            Le calcul qui va être effectué ne dépend que des
+                                            données que vous allez indiquer.<br>
+                                            Il est purement anonyme et ne constitue en aucune façon une
+                                            déclaration de revenus.<br>
+                                            Vos revenus et charges doivent être mentionnés en Euros sans les
+                                            centimes.
+                                        </p>
+                                        <p>Pour plus de détails concernant la mise en place du
+                                            prélèvement à la source, cliquez
+                                            <a name="pas_cimr" class="aide-pas-cimr" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pas_cimr.htm" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pas_cimr.htm', 500, 350)"><img src="gfx/puce_aide_part.gif" alt="Page d'aide PAS et CIMR - Nouvelle fenêtre" title="Page d'aide PAS et CIMR; - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle"></a></p>
+                                    </td>
+                                </tr>
+                            </tbody></table> <a name="civil" id="civil"></a>
+
+                            <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                                <tbody><tr>
+                                    <td class="white-space-nowrap" width="1%"><img alt="" src="gfx/puc_target_part.gif" width="10" height="11"></td>
+
+                                    <td colspan="4">
+                                        <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                                            <tbody><tr>
+                                                <td width="1%" height="89" class="white-space-nowrap"><span class="titre"><span class="fgCommonDark">VOTRE ÉTAT
+                                                            CIVIL</span></span></td>
+
+                                                <td>
+                                                    <table role="presentation" width="100%" border="0">
+                                                        <tbody><tr>
+                                                            <td height="0" background="gfx/fil_dots_common_medium.gif"></td>
+                                                        </tr>
+                                                    </tbody></table>
+                                                </td>
+                                            </tr>
+                                        </tbody></table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td><a name="situation" id="situation"></a></td>
+
+                                    <td>&nbsp;</td>
+
+                                    <td>&nbsp;</td>
+
+                                    <td>&nbsp;</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="white-space-nowrap" width="1%"><img alt="" src="gfx/puc_target_part.gif" width="10" height="11"></td>
+
+                                    <td class="bgCommonDarkPart" colspan="3"><strong><span class="titre"><span class="txtWhite">Vous
+                                                    êtes :</span></span></strong></td>
+
+                                    <td align="right" valign="top" class="bgCommonDarkPart" width="12%"><img alt="" src="gfx/coi_hd_dark_part.gif" width="29" height="20"></td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td class="bgCommonSuperLightPart">
+                                        <p>Marié(e)s<a class="aide-situation-fiscale" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/situationfiscale.htm" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/situationfiscale.htm', 780, 350)"><img src="gfx/puce_aide_part.gif" alt="Page d'aide situation fiscale - Nouvelle fenêtre" title="Page d'aide situation fiscale - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle"></a></p>
+                                    </td>
+
+                                    <td align="right" class="bgCommonSuperLightPart" colspan="2">
+                                    </td>
+
+                                    <td class="bgCommonSuperLightPart" align="center" width="12%"><input title="Mariés" id="pre_situation_familleM" type="radio" value="M" data-field="etatCivil.pre_situation_famille" [field]="form.etatCivil.pre_situation_famille">
+                                        <strong>M</strong></td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2" width="1%"></td>
+
+                                    <td colspan="4" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td class="bgCommonSuperLightPart">
+                                        <p>PACSé(e)s<a class="aide-situation-fiscale" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/situationfiscale.htm" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/situationfiscale.htm', 780, 350)"><img src="gfx/puce_aide_part.gif" alt="Page d'aide situation fiscale - Nouvelle fenêtre" title="Page d'aide situation fiscale - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle"></a></p>
+                                    </td>
+
+                                    <td align="right" class="bgCommonSuperLightPart" colspan="2">
+
+                                    </td>
+
+                                    <td class="bgCommonSuperLightPart" align="center" width="12%"><input title="PACSés" id="pre_situation_familleO" type="radio" value="O" data-field="etatCivil.pre_situation_famille" [field]="form.etatCivil.pre_situation_famille">
+                                        <strong>O</strong></td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2" width="1%"></td>
+
+                                    <td colspan="4" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                </tr>
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td colspan="3" class="bgCommonSuperLightPart">
+                                        <p>Célibataire (ou vivant en union libre)</p>
+                                    </td>
+
+                                    <td class="bgCommonSuperLightPart" align="center"><input title="Célibataire" id="pre_situation_familleC" type="radio" value="C" data-field="etatCivil.pre_situation_famille" [field]="form.etatCivil.pre_situation_famille">
+                                        <strong>C</strong>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2" width="1%"></td>
+
+                                    <td colspan="4" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td class="bgCommonSuperLightPart">
+                                        <p>
+                                            Divorcé(e) ou séparé(e)
+                                            <a class="aide-situation-fiscale" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/situationfiscale.htm" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/situationfiscale.htm', 780, 350)"><img src="gfx/puce_aide_part.gif" alt="Page d'aide situation fiscale - Nouvelle fenêtre" title="Page d'aide situation fiscale - Nouvelle fenêtre" border="0" class="vertical-align-middle">
+                                           </a>
+                                       </p>
+                                    </td>
+
+                                    <td colspan="2" class="bgCommonSuperLightPart" align="right">
+                                    </td>
+
+                                    <td class="bgCommonSuperLightPart" align="center" width="12%">
+                                        <input title="Divorcé" id="pre_situation_familleD" type="radio" value="D" data-field="etatCivil.pre_situation_famille" [field]="form.etatCivil.pre_situation_famille">
+                                        <strong>D</strong>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2" width="1%"></td>
+
+                                    <td colspan="4" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td class="bgCommonSuperLightPart">
+                                        <p>
+                                            Veuf ou veuve
+                                            <a class="aide-situation-fiscale" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/situationfiscale.htm" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/situationfiscale.htm', 780, 350)">
+                                                <img src="gfx/puce_aide_part.gif" alt="Page d'aide situation fiscale - Nouvelle fenêtre" title="Page d'aide situation fiscale - Nouvelle fenêtre" border="0" class="vertical-align-middle">
+                                            </a>
+                                        </p>
+                                    </td>
+
+                                    <td align="right" class="bgCommonSuperLightPart" colspan="2">
+                                    </td>
+
+                                    <td class="bgCommonSuperLightPart" align="center" width="12%"><input title="Veuf" id="pre_situation_familleV" type="radio" value="V" data-field="etatCivil.pre_situation_famille" [field]="form.etatCivil.pre_situation_famille">
+                                        <strong>V</strong></td>
+                                </tr>
+
+                                <tr>
+                                    <td class="white-space-nowrap" width="1%"><img alt="" src="gfx/puc_target_part.gif" width="10" height="11"></td>
+
+                                    <td class="bgCommonDarkPart" colspan="4"><strong><span class="titre"><span class="txtWhite"><span id="vivez">Vous vivez en
+                                                        :</span></span></span></strong><a name="residence" id="residence"></a></td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td class="bgCommonSuperLightPart" colspan="3">
+                                        <p>
+                                            <span id="metropole">Métropole</span>
+                                        </p>
+                                    </td>
+
+                                    <td class="bgCommonSuperLightPart" align="center" width="12%"><input title="Métropole" id="pre_situation_residenceM" type="radio" value="M" aria-labelledby="vivez metropole pause" data-field="etatCivil.pre_situation_residence" [field]="form.etatCivil.pre_situation_residence"></td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2" width="1%"></td>
+
+                                    <td colspan="4" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td class="bgCommonSuperLightPart" colspan="3">
+                                        <p>
+                                            <span id="GMR">Guadeloupe, Martinique ou Réunion</span>
+                                        </p>
+                                    </td>
+
+                                    <td class="bgCommonSuperLightPart" align="center" width="12%"><input title="Guadeloupe, Martinique ou Réunion" id="pre_situation_residenceI" type="radio" value="I" aria-labelledby="vivez GMR pause" data-field="etatCivil.pre_situation_residence" [field]="form.etatCivil.pre_situation_residence"></td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2" width="1%"></td>
+
+                                    <td colspan="4" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td class="bgCommonSuperLightPart" colspan="3">
+                                        <p>
+                                            <span id="guyane">Guyane, Mayotte</span>
+                                        </p>
+                                    </td>
+
+                                    <td class="bgCommonSuperLightPart" align="center" width="12%"><input title="Guyane" id="pre_situation_residenceG" type="radio" value="G" aria-labelledby="vivez guyane pause" data-field="etatCivil.pre_situation_residence" [field]="form.etatCivil.pre_situation_residence"></td>
+                                </tr>
+
+                                <tr>
+                                    <td class="white-space-nowrap" width="1%"><img alt="" src="gfx/puc_target_part.gif" width="10" height="11"></td>
+
+                                    <td class="bgCommonDarkPart" colspan="4">
+                                        <strong>
+                                            <span class="titre">
+                                                <span class="txtWhite">
+                                                    Vos <span id="naissance">années de naissance</span> :
+                                                </span>
+                                            </span>
+                                        </strong>
+                                        <a name="annee_naissance" id="annee_naissance">
+                                        </a>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td colspan="4">
+                                        <table role="presentation" border="0" width="100%">
+                                            <tbody><tr>
+                                                <td align="right" class="bgCommonSuperLightPart" width="25%"><span id="dec1">Déclarant
+                                                        1</span> <span id="format4">(4 chiffres)</span></td>
+
+                                                <td align="left" class="bgCommonSuperLightPart" width="25%">
+                                                    <input title="0DA" id="B0DA" type="text" size="4" aria-labelledby="naissance dec1 format4 obligatoire pause" data-field="etatCivil._0DA" [field]="form.etatCivil._0DA">
+                                                    <span id="obligatoire">(champ
+                                                        obligatoire)</span></td>
+
+                                                <td align="right" class="bgCommonSuperLightPart" width="25%"><span id="dec2">Déclarant
+                                                        2</span> (4 chiffres)</td>
+
+                                                <td align="left" class="bgCommonSuperLightPart" width="25%">
+                                                    <input title="0DB" id="B0DB" type="text" size="4" aria-labelledby="naissance dec2 format4 champdec2 pause" data-field="etatCivil._0DB" [field]="form.etatCivil._0DB">
+                                                    <span id="champdec2">{{ conjointObligatoire() ? '(champ obligatoire)' : '' }}</span></td>
+                                            </tr>
+                                        </tbody></table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td class="white-space-nowrap" width="1%"><img alt="" src="gfx/puc_target_part.gif" width="10" height="11"></td>
+
+                                    <td class="bgCommonDarkPart" colspan="4"><strong><span class="titre"><span class="txtWhite">Parent
+                                                    isolé‌</span></span></strong><a name="isole" class="aide-parent-isole" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/parentisole.htm" id="isole" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/parentisole.htm', 500, 350)"><img src="gfx/puce_aide_part.gif" alt="Page d'aide Parent isolé - Nouvelle fenêtre" title="Page d'aide Parent isolé - Nouvelle fenêtre" width="17" height="17"></a></td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td colspan="3" class="bgCommonSuperLightPart">
+                                        <p>
+                                            <span id="libel0BT">Vous êtes célibataire, divorcé(e),
+                                                séparé(e), et vous vivez seul(e) au 1er janvier 2026 avec
+                                                votre (ou vos) enfant(s)
+                                                ou des personnes invalides recueillies sous votre toit, cochez la
+                                                case</span>
+                                        </p>
+                                    </td>
+
+                                    <td class="bgCommonSuperLightPart" align="center" width="12%"><input title="0BT" id="B0BT" type="checkbox" aria-labelledby="libel0BT pause" data-field="etatCivil._0BT" [field]="form.etatCivil._0BT">
+                                        <strong>T</strong></td>
+                                </tr>
+
+                                <tr>
+                                    <td class="white-space-nowrap" width="1%"><img alt="" src="gfx/puc_target_part.gif" width="10" height="11"></td>
+
+                                    <td class="bgCommonDarkPart" colspan="4">
+                                        <strong>
+                                            <span class="titre">
+                                                <span class="txtWhite">
+                                                    Attribution d'une demi-part supplémentaire
+                                                </span>
+                                            </span>
+                                        </strong>
+
+                                        <a name="demi-part" class="aide-situations" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/situations.htm" id="demi-part" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/situations.htm', 500, 350)">
+                                           <img src="gfx/puce_aide_part.gif" alt="Page d'aide demi-part supplémentaire - Nouvelle fenêtre" title="Page d'aide demi-part supplémentaire - Nouvelle fenêtre" width="17" height="17" border="0">
+                                        </a>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td colspan="3" class="bgCommonSuperLightPart"><strong><span id="seul1">1. En cas
+                                                de célibat, divorce, séparation, veuvage</span></strong><br>
+                                        – <span id="seul1caseL1">Vous
+                                            viviez seul(e) au 1<sup>er</sup> janvier 2026 et vous avez un enfant :
+                                        </span><br>
+
+                                        <div class="padding-left-30px">
+                                            <span id="seul1caseL2">– majeur ou marié/pacsé (ou mineur
+                                                imposé en
+                                                son nom propre) non rattaché à votre foyer ;<br> –
+                                                décédé
+                                                après l'âge de 16 ans ou par suite de faits de guerre.<br>
+                                                – Vous avez
+                                                élevé cet enfant pendant au moins cinq années au cours
+                                                desquelles vous viviez
+                                                seul
+                                            </span> <a name="demi-partE" class="aide-situations-seul" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/situations.htm#seul" id="demi-partE" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/situations.htm#seul', 500, 350)"><img src="gfx/puce_aide_part.gif" alt="Page d'aide parent seul - Nouvelle fenêtre" title="Page d'aide parent seul - Nouvelle fenêtre" width="17" height="17" border="0"></a>
+                                        </div>
+                                    </td>
+
+                                    <td align="center" class="bgCommonSuperLightPart"><input title="0AL" id="B0AL" type="checkbox" aria-labelledby="seul1 seul1caseL1 seul1caseL2 pause" data-field="etatCivil._0AL" [field]="form.etatCivil._0AL"><strong>L</strong>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td colspan="3" class="bgCommonSuperLightPart"><br> – <span id="seul1caseN">Vous
+                                            ne
+                                            viviez pas seul(e) au 1<sup>er</sup> janvier 2026
+                                        </span> <a name="demi-partK" class="aide-situations" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/situations.htm" id="demi-partK" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/situations.htm', 500, 350)"><img src="gfx/puce_aide_part.gif" alt="Page d'aide parent seul - Nouvelle fenêtre" title="Page d'aide parent seul - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle"></a>
+                                    </td>
+
+                                    <td align="center" class="bgCommonSuperLightPart"><input title="0AN" id="B0AN" type="checkbox" aria-labelledby="seul1 seul1caseN pause" data-field="etatCivil._0AN" [field]="form.etatCivil._0AN">
+                                        <strong>N</strong>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2" width="1%"></td>
+
+                                    <td colspan="4" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td colspan="3" class="bgCommonSuperLightPart"><strong><span id="seul2">2.
+                                                Titulaire d'une pension (militaire, accident du travail) pour une
+                                                invalidité d'au moins
+                                                40&nbsp;% ou de la carte invalidité ou de la carte
+                                                mobilité inclusion (CMI)
+                                                invalidité</span></strong>
+                                    </td>
+
+                                    <td align="center" class="bgCommonSuperLightPart"><input title="0AP" id="B0AP" type="checkbox" aria-labelledby="seul2 pause" data-field="etatCivil._0AP" [field]="form.etatCivil._0AP">
+                                        <strong>P</strong>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td colspan="3" class="bgCommonSuperLightPart">
+                                        <p>
+                                            <span id="seul2caseF">Votre conjoint remplit ces conditions, ou votre
+                                                conjoint,
+                                                décédé en 2026, remplissait ces conditions</span>
+                                        </p>
+                                    </td>
+
+                                    <td align="center" class="bgCommonSuperLightPart" width="12%"><input title="0AF" id="B0AF" type="checkbox" aria-labelledby="seul2 seul2caseF pause" data-field="etatCivil._0AF" [field]="form.etatCivil._0AF">
+                                        <strong>F</strong></td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2" width="1%"></td>
+
+                                    <td colspan="4" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td colspan="3" class="bgCommonSuperLightPart"><strong><span id="seul3">3.
+                                                Titulaire de la carte du combattant ou d'une pension militaire
+                                                d'invalidité ou de
+                                                victime de guerre</span></strong></td>
+
+                                    <td align="center" class="bgCommonSuperLightPart"></td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td colspan="3" class="bgCommonSuperLightPart">– <span id="seul3caseW">Vous
+                                            êtes
+                                            célibataire, divorcé(e), séparé(e), veuf(ve) et :</span>
+
+                                        <div class="padding-left-30px">
+                                            <span id="seul3caseW2">– vous avez plus de 74 ans et vous remplissez
+                                                ces
+                                                conditions ;<br> – ou vous avez plus de 74 ans et votre conjoint(e)
+                                                décédé(e) bénéficiait de la demi-part
+                                                supplémentaire ou était titulaire de la carte du combattant ;<br>
+                                                – ou votre conjoint(e) décédé(e) en 2026
+                                                bénéficiait de la
+                                                demi-part supplémentaire.
+                                            </span>
+                                        </div>
+                                    </td>
+
+                                    <td align="center" class="bgCommonSuperLightPart"><input title="0AW" id="B0AW" type="checkbox" aria-labelledby="seul3 seul3caseW seul3caseW2 pause" data-field="etatCivil._0AW" [field]="form.etatCivil._0AW">
+                                        <strong>W</strong></td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td colspan="3" class="bgCommonSuperLightPart"><span id="seul3caseS">Vous êtes
+                                            marié(e)s ou lié(e)s par un PACS et l'un des deux
+                                            déclarants, âgé de
+                                            plus de 74 ans, remplit ces conditions</span></td>
+
+                                    <td align="center" class="bgCommonSuperLightPart"><input title="0AS" id="B0AS" type="checkbox" aria-labelledby="seul3 seul3caseS pause" data-field="etatCivil._0AS" [field]="form.etatCivil._0AS">
+                                        <strong>S</strong></td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td colspan="3" class="bgCommonSuperLightPart">
+                                        <p>
+                                            <span id="seul3caseG">Vous avez une pension de veuf(ve) de guerre</span>
+                                        </p>
+                                    </td>
+
+                                    <td align="center" class="bgCommonSuperLightPart" width="12%"><input title="0AG" id="B0AG" type="checkbox" aria-labelledby="seul3 seul3caseG pause" data-field="etatCivil._0AG" [field]="form.etatCivil._0AG">
+                                        <strong>G</strong></td>
+                                </tr>
+
+                                <tr>
+                                    <td class="white-space-nowrap" width="1%"><img alt="" src="gfx/puc_target_part.gif" width="10" height="11"></td>
+
+                                    <td class="bgCommonDarkPart" colspan="4"><strong><span class="titre"><span class="txtWhite">Avez-vous
+                                                    des personnes à charge ?</span></span></strong> <a name="pcharges" class="aide-personne-a-charge" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/personne_a_charge.htm" id="pcharges" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/personne_a_charge.htm', 500, 350)"><img src="gfx/puce_aide_part.gif" alt="Page d'aide personnes à charge - Nouvelle fenêtre" title="Page d'aide personnes à charge - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle"></a>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td colspan="3" class="bgCommonSuperLightPart">
+                                        <p>
+                                            <span id="nbenf">Nombre d'</span><span id="jeune">enfants non mariés
+                                                de moins de 18
+                                                ans au 1<sup>er</sup> janvier 2026, ou nés en 2026, ou
+                                                handicapés quel que soit
+                                                leur âge
+                                            </span>
+                                        </p>
+                                    </td>
+
+                                    <td align="center" class="bgCommonSuperLightPart" width="12%"><input title="0CF" id="B0CF" type="text" size="2" aria-labelledby="nbenf jeune pause" data-field="etatCivil._0CF" [field]="form.etatCivil._0CF"> <strong>F</strong></td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td colspan="4" align="right" class="bgCommonSuperLightPart">
+                                        <span id="anneenaissance">
+                                            Années de naissance (4 chiffres) :
+                                        </span>
+                                        <span class="pos-absolute left-neg-10000" id="enf11">
+                                            1 sur 6
+                                        </span>
+                                        <input title="0F0" id="B0F0" type="text" size="4" aria-labelledby="anneenaissance jeune enf11 pause" data-field="etatCivil._0F0" [field]="form.etatCivil._0F0">
+                                        &nbsp;
+
+                                        <span class="pos-absolute left-neg-10000" id="enf12">
+                                            2 sur 6
+                                        </span>
+                                        <input title="0F1" id="B0F1" type="text" size="4" aria-labelledby="anneenaissance jeune enf12 pause" data-field="etatCivil._0F1" [field]="form.etatCivil._0F1">
+                                        &nbsp;
+
+                                        <span class="pos-absolute left-neg-10000" id="enf13">
+                                            3 sur 6
+                                        </span>
+                                        <input title="0F2" id="B0F2" type="text" size="4" aria-labelledby="anneenaissance jeune enf13 pause" data-field="etatCivil._0F2" [field]="form.etatCivil._0F2">
+                                        &nbsp;
+
+                                        <span class="pos-absolute left-neg-10000" id="enf14">
+                                            4 sur 6
+                                        </span>
+                                        <input title="0F3" id="B0F3" type="text" size="4" aria-labelledby="anneenaissance jeune enf14 pause" data-field="etatCivil._0F3" [field]="form.etatCivil._0F3">
+                                        &nbsp;
+
+                                        <span class="pos-absolute left-neg-10000" id="enf15">
+                                            5 sur 6
+                                        </span>
+                                        <input title="0F4" id="B0F4" type="text" size="4" aria-labelledby="anneenaissance jeune enf15 pause" data-field="etatCivil._0F4" [field]="form.etatCivil._0F4">
+                                        &nbsp;
+
+                                         <span class="pos-absolute left-neg-10000" id="enf16">
+                                            6 sur 6
+                                         </span>
+                                         <input title="0F5" id="B0F5" type="text" size="4" aria-labelledby="anneenaissance jeune enf16 pause" data-field="etatCivil._0F5" [field]="form.etatCivil._0F5">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2" width="1%"></td>
+
+                                    <td colspan="4" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td colspan="3" class="bgCommonSuperLightPart">
+                                        <p>
+                                            Dont
+                                            <span id="invalide">
+                                                enfants titulaires de la carte d'invalidité ou de la CMI-invalidité
+                                            </span>
+                                        </p>
+                                    </td>
+
+                                    <td align="center" class="bgCommonSuperLightPart" width="12%">
+                                        <input title="0CG" id="B0CG" type="text" size="2" aria-labelledby="nbenf invalide pause" data-field="etatCivil._0CG" [field]="form.etatCivil._0CG">
+                                        <strong>G</strong>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td colspan="4" align="right" class="bgCommonSuperLightPart">
+                                        Années de naissance (4 chiffres) :
+                                        <span class="pos-absolute left-neg-10000" id="enf21">
+                                            1 sur 3
+                                        </span>
+                                        <input title="0G0" id="B0G0" type="text" size="4" aria-labelledby="anneenaissance invalide enf21 pause" data-field="etatCivil._0G0" [field]="form.etatCivil._0G0">
+                                        &nbsp;
+
+                                        <span class="pos-absolute left-neg-10000" id="enf22">
+                                            2 sur 3
+                                        </span>
+                                        <input title="0G1" id="B0G1" type="text" size="4" aria-labelledby="anneenaissance invalide enf22 pause" data-field="etatCivil._0G1" [field]="form.etatCivil._0G1">
+                                        &nbsp;
+
+                                        <span class="pos-absolute left-neg-10000" id="enf23">
+                                            3 sur 3
+                                        </span>
+                                        <input title="0G2" id="B0G2" type="text" size="4" aria-labelledby="anneenaissance invalide enf23 pause" data-field="etatCivil._0G2" [field]="form.etatCivil._0G2">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2" width="1%"></td>
+
+                                    <td colspan="4" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td colspan="3" class="bgCommonSuperLightPart">
+                                        <p>
+                                            Nombre de
+                                            <span id="inv80">
+                                                personnes (autres que vos enfants) vivant sous
+                                                votre toit et titulaires de la carte d'invalidité ou de la
+                                                CMI-invalidité
+                                            </span>
+                                        </p>
+                                    </td>
+
+                                    <td align="center" class="bgCommonSuperLightPart" width="12%">
+                                        <input title="0CR" id="B0CR" type="text" size="2" aria-labelledby="nbenf inv80 pause" data-field="etatCivil._0CR" [field]="form.etatCivil._0CR">
+                                        <strong>R</strong>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td colspan="4" align="right" class="bgCommonSuperLightPart">
+                                        Années de naissance (4 chiffres) :
+                                        <input title="0R0" id="B0R0" type="text" size="4" aria-labelledby="anneenaissance inv80 enf21 pause" data-field="etatCivil._0R0" [field]="form.etatCivil._0R0">
+
+                                        <input title="0R1" id="B0R1" type="text" size="4" aria-labelledby="anneenaissance inv80 enf22 pause" data-field="etatCivil._0R1" [field]="form.etatCivil._0R1">
+
+                                        <input title="0R2" id="B0R2" type="text" size="4" aria-labelledby="anneenaissance inv80 enf23 pause" data-field="etatCivil._0R2" [field]="form.etatCivil._0R2">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2" width="1%"></td>
+
+                                    <td colspan="4" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td colspan="3" class="bgCommonSuperLightPart">
+                                        <span id="alterne">
+                                            Nombre d'enfants en résidence alternée à charge en 2026
+                                            autres que les enfants rattachés
+                                        </span>
+                                        <a class="aide-personne-a-charge" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/personne_a_charge.htm" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/personne_a_charge.htm', 500, 350)">
+                                          <img src="gfx/puce_aide_part.gif" alt="Page d'aide résidence alternée - Nouvelle fenêtre" title="Page d'aide résidence alternée - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle">
+                                        </a>
+                                    </td>
+
+                                    <td align="center" class="bgCommonSuperLightPart" width="12%"></td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td colspan="3" class="bgCommonSuperLightPart"><span id="alterne1">Enfants non
+                                            mariés
+                                            de moins de 18 ans au 1<sup>er</sup> janvier 2026 ou nés en 2026, ou
+                                            handicapés quel
+                                            que soit leur âge :
+                                        </span></td>
+
+                                    <td align="center" class="bgCommonSuperLightPart" width="12%"><input title="0CH" id="B0CH" type="text" size="2" aria-labelledby="nbenf alterne alterne1 pause" data-field="etatCivil._0CH" [field]="form.etatCivil._0CH">
+                                        <strong>H</strong></td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td align="right" class="bgCommonSuperLightPart" colspan="4">
+                                        Années de naissance (4 chiffres) :
+                                        <input title="0H0" id="B0H0" type="text" size="4" aria-labelledby="anneenaissance alterne1 enf11 pause" data-field="etatCivil._0H0" [field]="form.etatCivil._0H0">
+                                        <input title="0H1" id="B0H1" type="text" size="4" aria-labelledby="anneenaissance alterne1 enf12 pause" data-field="etatCivil._0H1" [field]="form.etatCivil._0H1">
+                                        <input title="0H2" id="B0H2" type="text" size="4" aria-labelledby="anneenaissance alterne1 enf13 pause" data-field="etatCivil._0H2" [field]="form.etatCivil._0H2">
+                                        <input title="0H3" id="B0H3" type="text" size="4" aria-labelledby="anneenaissance alterne1 enf14 pause" data-field="etatCivil._0H3" [field]="form.etatCivil._0H3">
+                                        <input title="0H4" id="B0H4" type="text" size="4" aria-labelledby="anneenaissance alterne1 enf15 pause" data-field="etatCivil._0H4" [field]="form.etatCivil._0H4">
+                                        <input title="0H5" id="B0H5" type="text" size="4" aria-labelledby="anneenaissance alterne1 enf16 pause" data-field="etatCivil._0H5" [field]="form.etatCivil._0H5">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td class="bgCommonSuperLightPart" colspan="3"><span id="alterne2">Dont enfants en
+                                            résidence alternée titulaires d'une carte d'invalidité ou
+                                            de la
+                                            CMI-invalidité</span></td>
+
+                                    <td align="center" class="bgCommonSuperLightPart" width="12%"><input title="0CI" id="B0CI" type="text" size="2" aria-labelledby="nbenf alterne alterne2 pause" data-field="etatCivil._0CI" [field]="form.etatCivil._0CI">
+                                        <strong>I</strong></td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td colspan="4" align="right" class="bgCommonSuperLightPart">
+                                        Années de naissance (4 chiffres) :
+                                        <span class="pos-absolute left-neg-10000" id="enf31">
+                                            1 sur 4
+                                        </span>
+                                        <input title="0I0" id="B0I0" type="text" size="4" aria-labelledby="anneenaissance alterne2 enf31 pause" data-field="etatCivil._0I0" [field]="form.etatCivil._0I0">
+                                        &nbsp;
+
+                                        <span class="pos-absolute left-neg-10000" id="enf32">
+                                            2 sur 4
+                                        </span>
+                                        <input title="0I1" id="B0I1" type="text" size="4" aria-labelledby="anneenaissance alterne2 enf32 pause" data-field="etatCivil._0I1" [field]="form.etatCivil._0I1">
+                                        &nbsp;
+
+                                        <span class="pos-absolute left-neg-10000" id="enf33">
+                                            3 sur 4
+                                        </span>
+                                        <input title="0I2" id="B0I2" type="text" size="4" aria-labelledby="anneenaissance alterne2 enf33 pause" data-field="etatCivil._0I2" [field]="form.etatCivil._0I2">
+                                        &nbsp;
+
+                                        <span class="pos-absolute left-neg-10000" id="enf34">
+                                            4 sur 4
+                                        </span>
+                                        <input title="0I3" id="B0I3" type="text" size="4" aria-labelledby="anneenaissance alterne2 enf34 pause" data-field="etatCivil._0I3" [field]="form.etatCivil._0I3">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td colspan="4" align="right" class="bgCommonSuperLightPart"></td>
+                                </tr>
+
+                                <tr>
+                                    <td class="white-space-nowrap" width="1%"><img alt="" src="gfx/puc_target_part.gif" width="10" height="11"></td>
+
+                                    <td class="bgCommonDarkPart" colspan="4"><strong><span class="titre"><span class="txtWhite">Avez-vous
+                                                    des enfants majeurs ou mariés rattachés
+                                                    ?</span></span></strong>
+                                        <a name="rattaches" class="aide-personne-a-charge-j" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/personne_a_charge.htm#J" id="rattaches" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/personne_a_charge.htm#J', 500, 350)"><img src="gfx/puce_aide_part.gif" alt="Page d'aide enfants rattachés - Nouvelle fenêtre" title="Page d'aide enfants rattachés - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle"></a>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td class="bgCommonSuperLightPart" colspan="3">
+                                        <p>
+                                            <span id="rattache1">Nombre d'enfants majeurs célibataires (ou veufs
+                                                ou
+                                                divorcés) sans enfant qui demandent leur rattachement</span>
+                                        </p>
+                                    </td>
+
+                                    <td align="center" class="bgCommonSuperLightPart" width="12%"><input title="0DJ" id="B0DJ" type="text" size="2" aria-labelledby="rattache1 pause" data-field="etatCivil._0DJ" [field]="form.etatCivil._0DJ"> <strong>J</strong></td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2" width="1%"></td>
+
+                                    <td colspan="4" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td class="bgCommonSuperLightPart" colspan="3">
+                                        <p>
+                                            <span id="rattache2">Nombre d'enfants mariés/pacsés et d'enfants
+                                                non
+                                                mariés chargés de famille (y compris le conjoint et les
+                                                enfants)</span>
+                                        </p>
+                                    </td>
+
+                                    <td align="center" class="bgCommonSuperLightPart" width="12%"><input title="0DN" id="B0DN" type="text" size="2" aria-labelledby="rattache2 pause" data-field="etatCivil._0DN" [field]="form.etatCivil._0DN"> <strong>N</strong></td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2" width="1%"></td>
+
+                                    <td colspan="4" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                </tr>
+
+                                <tr>
+                                    <td colspan="4"></td>
+
+                                    <td width="12%"><img alt="" src="gfx/trans.gif" width="120" height="1"></td>
+                                </tr>
+
+                                <tr>
+                                    <td width="1%"></td>
+
+                                    <td colspan="4">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                            <tbody><tr>
+                                                <td class="bgCommonDarkPart" valign="bottom"><img alt="" src="gfx/coi_bg_recherche_part.gif" class="display-block" width="132" height="24"></td>
+
+                                                <td class="bgCommonDarkPart" align="right"></td>
+
+                                                <td class="bgCommonDarkPart" align="right"><a class="suite1" href="#" (click)="nav.next($event)"><img alt="page revenus et charges" title="page revenus et charges" src="gfx/bt_suite_part.gif" width="90" height="24" border="0"></a></td>
+
+                                                <td class="bgCommonDarkPart" valign="top" align="right"><img alt="" src="gfx/coi_hd_dark_part.gif" width="29" height="20" border="0"></td>
+                                            </tr>
+                                        </tbody></table>
+                                    </td>
+                                </tr>
+                            </tbody></table>
+                        </td>
+                    </tr>
+                </tbody></table>
+            </form>
+        </div>

@@ -1,0 +1,565 @@
+<div class="width-100 height-100" id="p04">
+            <form id="form4" novalidate="" (submit)="$event.preventDefault()">
+                <p class="pos-absolute top-neg-100-px">
+                    
+                </p>
+
+                <table role="presentation" width="90%" border="0">
+                    <tbody><tr>
+                        <td>
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tbody><tr>
+                                    <td valign="top" width="1%"><img src="gfx/puc_target_part.gif" alt="" width="10" height="11" border="0" vspace="2"></td>
+
+                                    <td>
+                                        <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                                            <tbody><tr>
+                                                <td width="1%" class="white-space-nowrap">
+                                                  <span class="titre">
+                                                    <span class="fgCommonDark">
+                                                      CALCUL DE L'IMPÔT 2027 SUR LES REVENUS 2026
+                                                    </span>
+                                                  </span>
+                                                </td>
+
+                                                <td valign="bottom">
+                                                    <table role="presentation" width="100%" border="0">
+                                                        <tbody><tr>
+                                                            <td height="0" background="gfx/fil_dots_common_medium.gif"></td>
+                                                        </tr>
+                                                    </tbody></table>
+                                                </td>
+                                            </tr>
+                                        </tbody></table> <br>
+
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                            <tbody><tr>
+                                                <td height="24"><span class="titrePagePart">Modèle complet</span>
+                                                </td>
+                                            </tr>
+                                        </tbody></table>
+
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                                            <tbody><tr>
+                                                <td height="1" class="bgCommonMediumPart"></td>
+                                            </tr>
+                                        </tbody></table>
+
+                                        <p></p>
+                                    </td>
+                                </tr>
+                            </tbody></table>
+
+                            <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                                <tbody><tr>
+                                    <td class="white-space-nowrap" width="1%"><img src="gfx/puc_target_part.gif" alt="" width="10" height="11" border="0" vspace="2"></td>
+
+                                    <td colspan="5">
+                                        <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                                            <tbody><tr>
+                                                <td width="1%" class="white-space-nowrap"><span class="titre"><span class="fgCommonDark">VOS REVENUS</span></span></td>
+
+                                                <td>
+                                                    <table role="presentation" width="100%" border="0">
+                                                        <tbody><tr>
+                                                            <td height="0" background="gfx/fil_dots_common_medium.gif"></td>
+                                                        </tr>
+                                                    </tbody></table>
+                                                </td>
+                                            </tr>
+                                        </tbody></table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td>&nbsp;</td>
+
+                                    <td>&nbsp;</td>
+
+                                    <td>&nbsp;</td>
+
+                                    <td>&nbsp;</td>
+                                </tr>
+
+                                <!-- TABLEAU DES PENSIONS -->
+
+                                <tr>
+                                    <td class="white-space-nowrap" valign="top" height="23"><img alt="" src="gfx/puc_target_part.gif" width="10" height="11"></td>
+                                    <td class="bgCommonDarkPart" colspan="4" height="23"><strong> <span class="titre">
+                                                <span class="txtWhite"> PENSIONS, RETRAITES, RENTES </span>
+                                            </span>
+                                        </strong> <a class="aide-pensions" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pensions.htm" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pensions.htm', 500, 350)"> <img src="gfx/puce_aide_part.gif" alt="Page d'aide pensions - Nouvelle fenêtre" title="Page d'aide pensions - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle">
+                                        </a></td>
+                                    <td align="right" valign="top" class="bgCommonDarkPart" height="23"><img alt="" src="gfx/coi_hd_dark_part.gif" width="29" height="20"></td>
+                                </tr>
+
+                                <tr>
+                                    <td align="right"></td>
+                                    <td class="bgCommonLightPart" colspan="5">
+                                        <table role="presentation" border="0" width="100%" cellpadding="0" cellspacing="0">
+
+                                            <tbody><tr align="center">
+                                                <td>&nbsp;</td>
+                                                <td width="30"></td>
+                                                <td width="100" valign="middle"><strong> Déclarant 1 </strong></td>
+                                                <td width="30"></td>
+                                                <td width="100" valign="middle"><strong> Déclarant 2 </strong></td>
+                                                <td width="30"></td>
+                                                <td width="100"><strong> 1<sup>ère</sup> personne<br>à charge
+                                                    </strong></td>
+                                                <td width="30"></td>
+                                                <td width="100"><strong> 2<sup>ème</sup> personne<br>à charge
+                                                    </strong></td>
+                                            </tr>
+
+                                            <tr>
+                                                <td colspan="9" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                            </tr>
+
+                                            <tr class="bgCommonSuperLightPart">
+                                                <td><span id="rentes1"> <strong> Total des pensions, des retraites et
+                                                            des rentes </strong>
+                                                    </span> <a name="pensionsa" id="pensionsa"></a> <a class="aide-pensions-as" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pensions.htm#AS" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pensions.htm#AS', 500, 350)">
+                                                        <img src="gfx/puce_aide_part.gif" alt="Page d'aide pensions, retraites et rentes - Nouvelle fenêtre" title="Page d'aide pensions, retraites et rentes - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle">
+                                                    </a></td>
+                                                <td width="25"><strong> <span id="AS1"> 1AS </span>
+                                                    </strong></td>
+                                                <td><input title="1AS" id="B1AS" type="text" size="8" aria-labelledby="case AS1 rentes1 dec1 pause" data-field="pensions._1AS" [field]="form.pensions._1AS"></td>
+                                                <td width="25"><strong> <span id="BS1"> 1BS </span>
+                                                    </strong></td>
+                                                <td><input title="1BS" id="B1BS" type="text" size="8" aria-labelledby="case BS1 rentes1 dec2 pause" data-field="pensions._1BS" [field]="form.pensions._1BS"></td>
+                                                <td width="25"><strong> <span id="CS1"> 1CS </span>
+                                                    </strong></td>
+                                                <td><input title="1CS" id="B1CS" type="text" size="8" aria-labelledby="case CS1 rentes1 pac1 pause" data-field="pensions._1CS" [field]="form.pensions._1CS"></td>
+                                                <td width="25"><strong> <span id="DS1"> 1DS </span>
+                                                    </strong></td>
+                                                <td><input title="1DS" id="B1DS" type="text" size="8" aria-labelledby="case DS1 rentes1 pac2 pause" data-field="pensions._1DS" [field]="form.pensions._1DS"></td>
+                                            </tr>
+
+                                            <tr>
+                                                <td colspan="9" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                            </tr>
+
+                                            <tr class="bgCommonSuperLightPart">
+                                                <td><strong> <span id="rentes2"> Pensions de retraite en capital
+                                                            taxables à 7,5 % </span>
+                                                    </strong> <a name="pensionsat" id="pensionsat"></a> <a class="aide-pensions-at" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pensions.htm#AT" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pensions.htm#AT', 500, 350)">
+                                                        <img src="gfx/puce_aide_part.gif" alt="Page d'aide pensions capital taxable - Nouvelle fenêtre" title="Page d'aide pensions capital taxable - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle">
+                                                    </a></td>
+                                                <td width="25"><strong> <span id="AT1"> 1AT </span>
+                                                    </strong></td>
+                                                <td><input title="1AT" id="B1AT" size="8" aria-labelledby="case AT1 rentes2 dec1 pause" type="text" data-field="pensions._1AT" [field]="form.pensions._1AT"></td>
+                                                <td width="25"><strong> <span id="BT1"> 1BT </span>
+                                                    </strong></td>
+                                                <td><input title="1BT" id="B1BT" size="8" aria-labelledby="case BT1 rentes2 dec2 pause" type="text" data-field="pensions._1BT" [field]="form.pensions._1BT"></td>
+                                                <td width="25"><strong> <span id="CT1"> 1CT </span>
+                                                    </strong></td>
+                                                <td><input title="1CT" id="B1CT" size="8" aria-labelledby="case CT1 rentes2 pac1 pause" type="text" data-field="pensions._1CT" [field]="form.pensions._1CT"></td>
+                                                <td width="25"><strong> <span id="BT1"> 1BT </span>
+                                                    </strong></td>
+                                                <td><input title="1DT" id="B1DT" size="8" aria-labelledby="case DT1 rentes2 pac2 pause" type="text" data-field="pensions._1DT" [field]="form.pensions._1DT"></td>
+                                            </tr>
+                                            <tr>
+                                                <td colspan="9" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                            </tr>
+
+
+                                            <tr class="bgCommonSuperLightPart">
+                                                <td>
+                                                    <strong>
+                                                        <span id="pensCapNouve"> Pensions en capital des plans
+                                                            d'épargne retraite </span>
+                                                    </strong>
+                                                    <a class="aide-pensions-ai" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pensions.htm#AI" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pensions.htm#AI', 500, 350)">
+                                                        <img src="gfx/puce_aide_part.gif" alt="Page d'aide pensions capital nouveaux plans d'épargne retraite - Nouvelle fenêtre" title="Page d'aide pensions capital nouveaux plans d'épargne retraite - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle">
+                                                    </a>
+                                                </td>
+                                                <td width="25">
+                                                    <strong>
+                                                        <span id="AI1"> 1AI </span>
+                                                    </strong>
+                                                </td>
+                                                <td>
+                                                    <input title="1AI" id="B1AI" size="8" aria-labelledby="case AI1 pensCapNouve dec1 pause" type="text" data-field="pensions._1AI" [field]="form.pensions._1AI">
+                                                </td>
+                                                <td width="25">
+                                                    <strong>
+                                                        <span id="BI1"> 1BI </span>
+                                                    </strong>
+                                                </td>
+                                                <td>
+                                                    <input title="1BI" id="B1BI" size="8" aria-labelledby="case BI1 pensCapNouve dec2 pause" type="text" data-field="pensions._1BI" [field]="form.pensions._1BI">
+                                                </td>
+                                                <td width="25">
+                                                    <strong>
+                                                        <span id="CI1"> 1CI </span>
+                                                    </strong>
+                                                </td>
+                                                <td>
+                                                    <input title="1CI" id="B1CI" size="8" aria-labelledby="case CI1 pensCapNouve pac1 pause" type="text" data-field="pensions._1CI" [field]="form.pensions._1CI">
+                                                </td>
+                                                <td width="25">
+                                                    <strong>
+                                                        <span id="DI1"> 1DI </span>
+                                                    </strong>
+                                                </td>
+                                                <td>
+                                                    <input title="1DI" id="B1DI" size="8" aria-labelledby="case DI1 pensCapNouve pac2 pause" type="text" data-field="pensions._1DI" [field]="form.pensions._1DI">
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td colspan="9" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                            </tr>
+
+                                            <tr class="bgCommonSuperLightPart">
+                                                <td>
+                                                    <span id="rentes3">
+                                                        <strong>
+                                                            Pensions d'invalidité perçues
+                                                        </strong>
+                                                    </span>
+                                                    <a name="pensionsaz" id="pensionsaz"></a> <a class="aide-pensions-az" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pensions.htm#AZ" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pensions.htm#AZ', 500, 350)">
+                                                        <img src="gfx/puce_aide_part.gif" alt="Page d'aide Pensions d'invalidité - Nouvelle fenêtre" title="Page d'aide Pensions d'invalidité - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle">
+                                                    </a>
+                                                </td>
+                                                <td width="25">
+                                                    <strong>
+                                                        <span id="AZ1"> 1AZ </span>
+                                                    </strong>
+                                                </td>
+                                                <td>
+                                                    <input title="1AZ" id="B1AZ" type="text" size="8" aria-labelledby="case AZ1 rentes3 dec1 pause" data-field="pensions._1AZ" [field]="form.pensions._1AZ">
+                                                </td>
+                                                <td width="25">
+                                                    <strong>
+                                                        <span id="BZ1"> 1BZ </span>
+                                                    </strong>
+                                                </td>
+                                                <td>
+                                                    <input title="1BZ" id="B1BZ" type="text" size="8" aria-labelledby="case BZ1 rentes3 dec2 pause" data-field="pensions._1BZ" [field]="form.pensions._1BZ">
+                                                </td>
+                                                <td width="25">
+                                                    <strong>
+                                                        <span id="CZ1"> 1CZ </span>
+                                                    </strong>
+                                                </td>
+                                                <td><input title="1CS" id="B1CZ" type="text" size="8" aria-labelledby="case CZ1 rentes3 pac1 pause" data-field="pensions._1CZ" [field]="form.pensions._1CZ"></td>
+                                                <td width="25"><strong> <span id="DZ1"> 1DZ </span>
+                                                    </strong></td>
+                                                <td>
+                                                    <input title="1DZ" id="B1DZ" type="text" size="8" aria-labelledby="case DZ1 rentes3 pac2 pause" data-field="pensions._1DZ" [field]="form.pensions._1DZ">
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td colspan="9" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                            </tr>
+
+                                            <tr class="bgCommonSuperLightPart">
+                                                <td><span id="rentes4"> <strong> Pensions alimentaires perçues
+                                                        </strong>
+                                                    </span> <a name="pensionsao" id="pensionsao"></a> <a class="aide-pensions-ao" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pensions.htm#AO" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pensions.htm#AO', 500, 350)">
+                                                        <img src="gfx/puce_aide_part.gif" alt="Page d'aide Pensions alimentaires - Nouvelle fenêtre" title="Page d'aide Pensions alimentaires - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle">
+                                                    </a></td>
+                                                <td width="25"><strong> <span id="AO1"> 1AO </span>
+                                                    </strong></td>
+                                                <td><input title="1AO" id="B1AO" type="text" size="8" aria-labelledby="case AO1 rentes4 dec1 pause" data-field="pensions._1AO" [field]="form.pensions._1AO"></td>
+                                                <td width="25"><strong> <span id="BO1"> 1BO </span>
+                                                    </strong></td>
+                                                <td><input title="1BO" id="B1BO" type="text" size="8" aria-labelledby="case BO1 rentes4 dec2 pause" data-field="pensions._1BO" [field]="form.pensions._1BO">
+                                                </td>
+                                                <td width="25"><strong> <span id="CO1"> 1CO </span>
+                                                    </strong></td>
+                                                <td><input title="1CO" id="B1CO" type="text" size="8" aria-labelledby="case CO1 rentes4 pac1 pause" data-field="pensions._1CO" [field]="form.pensions._1CO"></td>
+                                                <td width="25"><strong> <span id="DO1"> 1DO </span>
+                                                    </strong></td>
+                                                <td><input title="1DO" id="B1DO" type="text" size="8" aria-labelledby="case DO1 rentes4 pac2 pause" data-field="pensions._1DO" [field]="form.pensions._1DO"></td>
+                                            </tr>
+                                            <tr>
+                                                <td colspan="9" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                            </tr>
+
+                                            <tr class="bgCommonSuperLightPart">
+                                                <td><span id="rentes4a"> <strong> Pensions perçues par les
+                                                            non-résidents et pensions de source
+                                                            étrangère avec 
+                                                            crédit d’impôt égal à
+                                                            l’impôt
+                                                            français </strong>
+                                                    </span></td>
+                                                <td width="25"><strong> <span id="AL1"> 1AL </span>
+                                                    </strong></td>
+                                                <td><input title="1AL" id="B1AL" type="text" size="8" class="calculPas4" aria-labelledby="case AL1 rentes4a dec1 pause" data-field="pensions._1AL" [field]="form.pensions._1AL"></td>
+                                                <td width="25"><strong> <span id="BL1"> 1BL </span>
+                                                    </strong></td>
+                                                <td><input title="1BL" id="B1BL" type="text" size="8" class="calculPas4" aria-labelledby="case BL1 rentes4a dec2 pause" data-field="pensions._1BL" [field]="form.pensions._1BL"></td>
+                                                <td width="25"><strong> <span id="CL1"> 1CL </span>
+                                                    </strong></td>
+                                                <td><input title="1CL" id="B1CL" type="text" size="8" class="calculPas4" aria-labelledby="case CL1 rentes4a pac1 pause" data-field="pensions._1CL" [field]="form.pensions._1CL"></td>
+                                                <td width="25"><strong> <span id="DL1"> 1DL </span>
+                                                    </strong></td>
+                                                <td><input title="1DL" id="B1DL" type="text" size="8" class="calculPas4" aria-labelledby="case DL1 rentes4a pac2 pause" data-field="pensions._1DL" [field]="form.pensions._1DL"></td>
+                                            </tr>
+                                            <tr>
+                                                <td colspan="9" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                            </tr>
+
+                                            <tr class="bgCommonSuperLightPart">
+                                                <td><span id="rentes4b"> <strong> Autres pensions imposables de source
+                                                            étrangère </strong>
+                                                    </span></td>
+                                                <td width="25"><strong> <span id="AM1"> 1AM </span>
+                                                    </strong></td>
+                                                <td><input title="1AM" id="B1AM" type="text" size="8" aria-labelledby="case AM1 rentes4b dec1 pause" data-field="pensions._1AM" [field]="form.pensions._1AM"></td>
+                                                <td width="25"><strong> <span id="BM1"> 1BM </span>
+                                                    </strong></td>
+                                                <td><input title="1BM" id="B1BM" type="text" size="8" aria-labelledby="case BM1 rentes4b dec2 pause" data-field="pensions._1BM" [field]="form.pensions._1BM"></td>
+                                                <td width="25"><strong> <span id="CM1"> 1CM </span>
+                                                    </strong></td>
+                                                <td><input title="1CM" id="B1CM" type="text" size="8" aria-labelledby="case CM1 rentes4b pac1 pause" data-field="pensions._1CM" [field]="form.pensions._1CM"></td>
+                                                <td width="25"><strong> <span id="DM1"> 1DM </span>
+                                                    </strong></td>
+                                                <td><input title="1DM" id="B1DM" type="text" size="8" aria-labelledby="case DM1 rentes4b pac2 pause" data-field="pensions._1DM" [field]="form.pensions._1DM"></td>
+                                            </tr>
+                                            <tr>
+                                                <td colspan="9" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                            </tr>
+
+                                            <tr class="bgCommonSuperLightPart">
+                                                <td>
+                                                  <span id="rentes5b">
+                                                    <strong>
+                                                      En 2027, vous ne percevez plus de
+                                                      pensions déclarées lignes 1AO, 1AM
+                                                    </strong>
+                                                  </span>
+                                                </td>
+                                                <td width="25"><strong> <span id="HK1"> 1HK </span>
+                                                    </strong></td>
+                                                <td><input title="1HK" id="B1HK" type="checkbox" size="8" aria-labelledby="case HK1 rentes5b dec1 pause" data-field="pensions._1HK" [field]="form.pensions._1HK"></td>
+                                                <td width="25"><strong> <span id="HL1"> 1HL </span>
+                                                    </strong></td>
+                                                <td><input title="1HL" id="B1HL" type="checkbox" size="8" aria-labelledby="case HL1 rentes5b dec2 pause" data-field="pensions._1HL" [field]="form.pensions._1HL"></td>
+                                                <td width="25"><strong> <span id="HP1"> 1HP </span>
+                                                    </strong></td>
+                                                <td><input title="1HP" id="B1HP" type="checkbox" size="8" aria-labelledby="case HP1 rentes5b pac1 pause" data-field="pensions._1HP" [field]="form.pensions._1HP"></td>
+                                                <td width="25"><strong> <span id="HQ1"> 1HQ </span>
+                                                    </strong></td>
+                                                <td><input title="1HQ" id="B1HQ" type="checkbox" size="8" aria-labelledby="case HQ1 rentes5b pac2 pause" data-field="pensions._1HQ" [field]="form.pensions._1HQ"></td>
+                                            </tr>
+
+
+
+                                            <tr>
+                                                <td colspan="9" height="2" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                            </tr>
+
+                                        </tbody></table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="white-space-nowrap" valign="top" height="23"><img alt="" src="gfx/puc_target_part.gif" width="10" height="11"></td>
+                                    <td class="bgCommonDarkPart" colspan="5"><span class="titre"> <span class="txtWhite" id="rentes5"> <strong> PENSIONS EXONÉRÉES DE SOURCE
+                                                    ÉTRANGÈRE POUR LE CALCUL DU TAUX EFFECTIF </strong>
+                                            </span> <a name="source_etrangere2" id="source_etrangere2"></a> <a class="aide-pensions" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pensions.htm" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pensions.htm', 500, 350)">
+                                                <img src="gfx/puce_aide_part.gif" alt="Page d'aide pensions de source étrangère - Nouvelle fenêtre" title="Page d'aide pensions de source étrangère - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle">
+                                            </a>
+                                        </span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+                                    <td colspan="4"><strong> <span class="italique"> N'indiquez pas ces revenus ligne
+                                                8TI. </span>
+                                        </strong></td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+                                    <td colspan="5" class="bgCommonSuperLightPart">
+                                        <table role="presentation" border="0" width="100%" cellpadding="0" cellspacing="0">
+                                            <tbody><tr align="center">
+                                                <td>&nbsp;</td>
+                                                <td width="30"></td>
+                                                <td width="100" valign="middle"><strong> Déclarant 1 </strong></td>
+                                                <td width="30"></td>
+                                                <td width="100" valign="middle"><strong> Déclarant 2 </strong></td>
+                                                <td width="30"></td>
+                                                <td width="100"><strong> 1<sup>ère</sup> personne<br>à charge
+                                                    </strong></td>
+                                                <td width="30"></td>
+                                                <td width="100"><strong> 2<sup>ème</sup> personne<br>à charge
+                                                    </strong></td>
+                                            </tr>
+
+                                            <tr>
+                                                <td colspan="9" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                            </tr>
+
+                                            <tr class="bgCommonSuperLightPart">
+                                                <td><strong> <span id="rentes5a"> Total des pensions nettes
+                                                            encaissées </span>
+                                                    </strong></td>
+                                                <td width="25"><strong> <span id="AH1"> 1AH </span>
+                                                    </strong></td>
+                                                <td><input title="1AH" id="B1AH" type="text" size="8" aria-labelledby="case AH1 rentes5 rentes5a dec1 pause" data-field="pensions._1AH" [field]="form.pensions._1AH"></td>
+                                                <td width="25"><strong> <span id="BH1"> 1BH </span>
+                                                    </strong></td>
+                                                <td><input title="1BH" id="B1BH" type="text" size="8" aria-labelledby="case BH1 rentes5 rentes5a dec1 pause" data-field="pensions._1BH" [field]="form.pensions._1BH"></td>
+                                                <td width="25"><strong> <span id="CH1"> 1CH </span>
+                                                    </strong></td>
+                                                <td><input title="1CH" id="B1CH" type="text" size="8" aria-labelledby="case CH1 rentes5 rentes5a dec1 pause" data-field="pensions._1CH" [field]="form.pensions._1CH"></td>
+                                                <td width="25"><strong> <span id="DH1"> 1DH </span>
+                                                    </strong></td>
+                                                <td><input title="1CH" id="B1DH" type="text" size="8" aria-labelledby="case DH1 rentes5 rentes5a dec1 pause" data-field="pensions._1DH" [field]="form.pensions._1DH"></td>
+                                            </tr>
+
+                                            <tr>
+                                                <td colspan="9" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                            </tr>
+                                        </tbody></table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+                                    <td colspan="5" class="bgCommonSuperLightPart"></td>
+                                </tr>
+
+                                <tr>
+                                    <td class="white-space-nowrap"><img alt="" src="gfx/puc_target_part.gif" width="10" height="11"></td>
+                                    <td class="bgCommonDarkPart" colspan="5"><span class="titre"> <span class="txtWhite">
+                                                <strong> <span id="rentes6"> RENTES VIAGÈRES À TITRE
+                                                        ONÉREUX </span>
+                                                </strong>
+                                            </span>
+                                        </span> <a name="rentes" id="rentes"></a> <a class="aide-pensions-aw" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pensions.htm#AW" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pensions.htm#AW', 500, 350)">
+                                            <img src="gfx/puce_aide_part.gif" alt="Page d'aide rentes viagères - Nouvelle fenêtre" title="Page d'aide rentes viagères - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle">
+                                        </a></td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+                                    <td colspan="5" class="bgCommonMediumPart"><strong> <span id="rentes7">
+                                                Indiquez pour chaque âge d'entrée en jouissance le total des
+                                                rentes
+                                                perçues par tous les membres du foyer fiscal </span>
+                                        </strong></td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+                                    <td colspan="5" class="bgCommonLightPart">
+                                        <table role="presentation" border="0" width="100%" cellpadding="0" cellspacing="0">
+                                            <tbody><tr align="center">
+                                                <td>&nbsp;</td>
+                                                <td width="30"></td>
+                                                <td width="100" valign="middle"><span id="rent50"> <strong>
+                                                            Moins de 50 ans</strong>
+                                                    </span></td>
+                                                <td width="30"></td>
+                                                <td width="100" valign="middle"><span id="rent59"><strong> De
+                                                            50 à 59 ans</strong>
+                                                    </span></td>
+                                                <td width="30"></td>
+                                                <td width="100"><span id="rent69"> <strong> De 60 à 69
+                                                            ans</strong>
+                                                    </span></td>
+                                                <td width="30"></td>
+                                                <td width="100"><span id="rent70"> <strong> A partir de 70
+                                                            ans</strong>
+                                                    </span></td>
+                                            </tr>
+
+                                            <tr>
+                                                <td colspan="9" height="2" class="bgCommonLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                            </tr>
+
+                                            <tr class="bgCommonLightPart">
+                                                <td><strong> <span id="rentes7a"> Rentes (cas
+                                                            général) </span>
+                                                    </strong></td>
+                                                <td width="25"><strong> <span id="AW1"> 1AW </span>
+                                                    </strong></td>
+                                                <td><input title="1AW" id="B1AW" type="text" size="8" aria-labelledby="case AW1 rentes6 rentes7 rentes7a rent50 pause" data-field="pensions._1AW" [field]="form.pensions._1AW">
+                                                </td>
+                                                <td width="25"><strong> <span id="BW1"> 1BW </span>
+                                                    </strong></td>
+                                                <td><input title="1BW" id="B1BW" type="text" size="8" aria-labelledby="case BW1 rentes6 rentes7 rentes7a rent59 pause" data-field="pensions._1BW" [field]="form.pensions._1BW">
+                                                </td>
+                                                <td width="25"><strong> <span id="CW1"> 1CW </span>
+                                                    </strong></td>
+                                                <td><input title="1CH" id="B1CW" type="text" size="8" aria-labelledby="case CW1 rentes6 rentes7 rentes7a rent69 pause" data-field="pensions._1CW" [field]="form.pensions._1CW">
+                                                </td>
+                                                <td width="25"><strong> <span id="DW1"> 1DW </span>
+                                                    </strong></td>
+                                                <td><input title="1DW" id="B1DW" type="text" size="8" aria-labelledby="case DW1 rentes6 rentes7 rentes7a rent70 pause" data-field="pensions._1DW" [field]="form.pensions._1DW">
+                                                </td>
+                                            </tr>
+
+                                            <tr>
+                                                <td colspan="9" height="2" class="bgCommonLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                            </tr>
+
+                                            <tr class="bgCommonLightPart">
+                                                <td><strong> <span id="rentes7b"> Rentes perçues par les
+                                                            non résidents et rentes de source
+                                                            étrangère avec
+                                                            crédit d’impôt égal à
+                                                            l’impôt français </span> <a class="aide-pensions-aw" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pensions.htm#AW" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/pensions.htm#AW', 500, 350)"><img src="gfx/puce_aide_part.gif" alt="page d'aide Rentes viagères - Nouvelle fenêtre" title="page d'aide Rentes viagères - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle"></a>
+                                                    </strong></td>
+                                                <td width="25"><strong> <span id="AR1"> 1AR </span>
+                                                    </strong></td>
+                                                <td><input title="1AR" id="B1AR" type="text" size="8" class="calculPas4" aria-labelledby="case AR1 rentes6 rentes7 rentes7b rent50 pause" data-field="pensions._1AR" [field]="form.pensions._1AR">
+                                                </td>
+                                                <td width="25"><strong> <span id="BR1"> 1BR </span>
+                                                    </strong></td>
+                                                <td><input title="1BR" id="B1BR" type="text" size="8" class="calculPas4" aria-labelledby="case BR1 rentes6 rentes7 rentes7b rent59 pause" data-field="pensions._1BR" [field]="form.pensions._1BR">
+                                                </td>
+                                                <td width="25"><strong> <span id="CR1"> 1CR </span>
+                                                    </strong></td>
+                                                <td><input title="1CR" id="B1CR" type="text" size="8" class="calculPas4" aria-labelledby="case CR1 rentes6 rentes7 rentes7b rent69 pause" data-field="pensions._1CR" [field]="form.pensions._1CR">
+                                                </td>
+                                                <td width="25"><strong> <span id="DR1"> 1DR </span>
+                                                    </strong></td>
+                                                <td><input title="1DR" id="B1DR" type="text" size="8" class="calculPas4" aria-labelledby="case DR1 rentes6 rentes7 rentes7b rent70 pause" data-field="pensions._1DR" [field]="form.pensions._1DR">
+                                                </td>
+                                            </tr>
+
+                                        </tbody></table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td colspan="5">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                            <tbody><tr>
+                                                <td class="bgCommonDarkPart" valign="bottom"><img alt="" src="gfx/coi_bg_recherche_part.gif" class="display-block" width="132" height="24"></td>
+
+                                                <td class="bgCommonDarkPart" align="right"><a class="page-precedente" href="#" (click)="nav.previous($event)"><img alt="‌page précédente‌" title="‌page précédente‌" src="gfx/bt_retour_part.gif" width="90" height="24" border="0"></a></td>
+
+                                                <td class="bgCommonDarkPart" align="right"><a class="suite4" href="#" (click)="nav.next($event)"><img alt="‌page suivante‌" title="‌page suivante‌" src="gfx/bt_suite_part.gif" width="90" height="24" border="0"></a></td>
+
+                                                <td class="bgCommonDarkPart" valign="top" align="right"><img alt="" src="gfx/coi_hd_dark_part.gif" width="29" height="20" border="0"></td>
+                                            </tr>
+                                        </tbody></table>
+                                    </td>
+                                </tr>
+                            </tbody></table>
+                        </td>
+                    </tr>
+                </tbody></table>
+            </form>
+        </div>

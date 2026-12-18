@@ -1,0 +1,339 @@
+<div class="width-100 height-100" id="p08">
+            <form id="form8" novalidate="" (submit)="$event.preventDefault()">
+                <p class="pos-absolute top-neg-100-px">
+                    
+                </p>
+
+                <table role="presentation" width="90%" border="0">
+                    <tbody><tr>
+                        <td>
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tbody><tr>
+                                    <td valign="top" width="1%"><img alt="" src="gfx/puc_target_part.gif" width="10" height="11"></td>
+
+                                    <td>
+                                        <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                                            <tbody><tr>
+                                                <td width="1%" class="white-space-nowrap"><span class="titre"><span class="fgCommonDark">CALCUL DE L'IMPÔT 2027 SUR LES
+                                                            REVENUS 2026</span></span></td>
+
+                                                <td valign="bottom">
+                                                    <table role="presentation" width="100%" border="0">
+                                                        <tbody><tr>
+                                                            <td height="0" background="gfx/fil_dots_common_medium.gif"></td>
+                                                        </tr>
+                                                    </tbody></table>
+                                                </td>
+                                            </tr>
+                                        </tbody></table> <br>
+
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                            <tbody><tr>
+                                                <td height="24"><span class="titrePagePart">Modèle complet</span>
+                                                </td>
+                                            </tr>
+                                        </tbody></table>
+
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                                            <tbody><tr>
+                                                <td height="1" class="bgCommonMediumPart"></td>
+                                            </tr>
+                                        </tbody></table>
+
+                                        <p></p>
+                                    </td>
+                                </tr>
+                            </tbody></table>
+
+                            <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                                <tbody><tr>
+                                    <td class="white-space-nowrap" width="1%"><img alt="" src="gfx/puc_target_part.gif" width="10" height="11"></td>
+
+                                    <td colspan="2">
+                                        <table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0">
+                                            <tbody><tr>
+                                                <td width="1%" class="white-space-nowrap"><span class="titre"><span class="fgCommonDark">VOS REVENUS</span></span></td>
+
+                                                <td>
+                                                    <table role="presentation" width="100%" border="0">
+                                                        <tbody><tr>
+                                                            <td height="0" background="gfx/fil_dots_common_medium.gif"></td>
+                                                        </tr>
+                                                    </tbody></table>
+                                                </td>
+                                            </tr>
+                                        </tbody></table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td><a name="fonciers" id="fonciers"></a></td>
+
+                                    <td>&nbsp;</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="white-space-nowrap"><img alt="" src="gfx/puc_target_part.gif" width="10" height="11"></td>
+
+                                    <td class="bgCommonDarkPart"><strong><span class="titre"><span class="txtWhite">REVENUS
+                                                    FONCIERS (loyers, fermages, parts de SCI,
+                                                    affichage)</span></span></strong>
+                                        <a class="aide-fonciers" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/fonciers.htm" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/fonciers.htm', 500, 350)"><img src="gfx/puce_aide_part.gif" alt="Page d'aide revenus fonciers - Nouvelle fenêtre" title="Page d'aide revenus fonciers - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle"></a></td>
+
+                                    <td align="right" valign="top" class="bgCommonDarkPart"><img alt="" src="gfx/coi_hd_dark_part.gif" width="29" height="20"></td>
+                                </tr>
+
+                                <tr>
+                                    <td colspan="3"></td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td class="bgCommonSuperLightPart">
+                                      <span id="fonc1">
+                                        <strong>Micro foncier</strong>
+                                        : Indiquez les recettes brutes (ne déduisez aucun abattement)
+                                      </span>
+                                      <a class="aide-fonciers" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/fonciers.htm" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/fonciers.htm', 500, 350)">
+                                        <img src="gfx/puce_aide_part.gif" alt="Page d'aide Micro foncier - Nouvelle fenêtre" title="Page d'aide Micro foncier - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle">
+                                       </a>
+                                    </td>
+
+                                    <td align="center" class="bgCommonSuperLightPart">
+                                      <strong>
+                                        <span id="BE4"> 4BE </span>
+                                      </strong>
+                                      <input title="4BE" id="B4BE" type="text" size="8" aria-labelledby="case BE4 fonc1 pause" data-field="revenusFonciers._4BE" [field]="form.revenusFonciers._4BE">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td class="bgCommonSuperLightPart">
+                                      <span id="fonc1b">
+                                        - dont recettes de source étrangère ouvrant droit à un crédit
+                                        d’impôt égal à l’impôt français
+                                      </span>
+                                    </td>
+
+                                    <td align="center" class="bgCommonSuperLightPart">
+                                      <strong>
+                                        <span id="BK4"> 4BK </span>
+                                      </strong>
+                                      <input title="4BK" id="B4BK" type="text" size="8" aria-labelledby="case BK4 fonc1b pause" data-field="revenusFonciers._4BK" [field]="form.revenusFonciers._4BK">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                  <td height="2"></td>
+
+                                  <td colspan="2" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif">
+                                  </td>
+                                </tr>
+
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td class="bgCommonSuperLightPart">
+                                      <span id="libelle4EB">
+                                        Recettes brutes exonérées à soumettre aux taux effectif
+                                      </span>
+                                    </td>
+
+                                    <td align="center" class="bgCommonSuperLightPart">
+                                      <strong>
+                                        <span id="EB4"> 4EB </span>
+                                      </strong>
+                                      <input title="4EB" id="B4EB" type="text" size="8" aria-labelledby="case EB4 libelle4EB pause" data-field="revenusFonciers._4EB" [field]="form.revenusFonciers._4EB">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                  <td height="2"></td>
+
+                                  <td colspan="2" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif">
+                                  </td>
+                                </tr>
+
+                                <tr>
+                                  <td>&nbsp;</td>
+
+                                  <td class="bgCommonSuperLightPart">
+                                    <span id="fonc2">
+                                      <strong> Régime réel : </strong>
+                                      revenus fonciers imposables
+                                    </span>
+                                  </td>
+
+                                  <td align="center" class="bgCommonSuperLightPart">
+                                    <strong>
+                                      <span id="BA4"> 4BA </span>
+                                    </strong>
+                                    <input title="4BA" id="B4BA" type="text" size="8" aria-labelledby="case BA4 fonc2 pause" data-field="revenusFonciers._4BA" [field]="form.revenusFonciers._4BA">
+                                  </td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td class="bgCommonSuperLightPart"><span id="fonc2b">- dont revenus de
+                                            source
+                                            étrangère ouvrant droit à un crédit
+                                            d’impôt égal
+                                            à l’impôt français </span></td>
+
+                                    <td align="center" class="bgCommonSuperLightPart"><strong><span id="BL4">4BL</span></strong>
+                                        <input title="4BA" id="B4BL" type="text" size="8" aria-labelledby="case BL4 fonc2b pause" data-field="revenusFonciers._4BL" [field]="form.revenusFonciers._4BL"></td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2"></td>
+
+                                    <td colspan="2" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td class="bgCommonSuperLightPart">
+                                      <span id="libelle4EA">
+                                        Revenus fonciers exonérés à soumettre aux taux effectif
+                                      </span>
+                                    </td>
+
+                                    <td align="center" class="bgCommonSuperLightPart">
+                                      <strong>
+                                        <span id="EA4">4EA</span>
+                                      </strong>
+                                      <input title="4EA" id="B4EA" type="text" size="8" aria-labelledby="case EA4 libelle4EA pause" data-field="revenusFonciers._4EA" [field]="form.revenusFonciers._4EA">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2"></td>
+
+                                    <td colspan="2" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                </tr>
+
+                                <tr>
+                                  <td>&nbsp;</td>
+
+                                  <td class="bgCommonSuperLightPart">
+                                    <span id="fonc3">
+                                      Déficit imputable sur les revenus fonciers
+                                    </span>
+                                  </td>
+
+                                  <td align="center" class="bgCommonSuperLightPart">
+                                    <strong>
+                                      <span id="BB4"> 4BB </span>
+                                    </strong>
+                                    <input title="4BB" id="B4BB" type="text" size="8" aria-labelledby="case BB4 fonc3 pause" data-field="revenusFonciers._4BB" [field]="form.revenusFonciers._4BB">
+                                  </td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2"></td>
+
+                                    <td colspan="2" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td class="bgCommonSuperLightPart"><span id="fonc4">Déficit imputable sur le
+                                            revenu
+                                            global</span></td>
+
+                                    <td align="center" class="bgCommonSuperLightPart"><strong><span id="BC4">4BC</span></strong>
+                                        <input title="4BC" id="B4BC" type="text" size="8" aria-labelledby="case BC4 fonc4 pause" data-field="revenusFonciers._4BC" [field]="form.revenusFonciers._4BC"></td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2"></td>
+
+                                    <td colspan="2" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td class="bgCommonSuperLightPart"><span id="fonc5">Déficits antérieurs
+                                            non encore
+                                            imputés</span></td>
+
+                                    <td align="center" class="bgCommonSuperLightPart"><strong><span id="BD4">4BD</span></strong>
+                                        <input title="4BD" id="B4BD" type="text" size="8" aria-labelledby="case BD4 fonc5 pause" data-field="revenusFonciers._4BD" [field]="form.revenusFonciers._4BD"></td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2"></td>
+
+                                    <td colspan="2" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td class="bgCommonSuperLightPart"><span id="fonc7">Amortissement "Robien" ou
+                                            "Borloo neuf "
+                                            déduit des revenus fonciers 2026 (investissements réalisés
+                                            en 2009)</span> <a class="aide-fonciers-BY" href="https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/fonciers.htm#BY" target="_blank" (click)="nav.popup($event, 'https://simulateur-ir-ifi.impots.gouv.fr/calcul_impot/2027/aides/fonciers.htm#BY', 500, 350)"><img src="gfx/puce_aide_part.gif" alt="Page d'aide Robien Borloo - Nouvelle fenêtre" title="Page d'aide Robien Borloo - Nouvelle fenêtre" width="17" height="17" border="0" class="vertical-align-middle"></a></td>
+
+                                    <td align="center" class="bgCommonSuperLightPart"><strong><span id="BY4">4BY</span></strong>
+                                        <input title="4BY" id="B4BY" type="text" size="8" aria-labelledby="case BY4 fonc7 pause" data-field="revenusFonciers._4BY" [field]="form.revenusFonciers._4BY"></td>
+                                </tr>
+
+                                <tr>
+                                    <td height="2"></td>
+
+                                    <td colspan="2" height="2" class="bgCommonSuperLightPart" background="gfx/fil_dots_common_medium_part.gif"></td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td class="bgCommonSuperLightPart">
+                                        <span id="fonc9">
+                                            Vous ne percevez plus de revenus fonciers en 2027, cochez la case
+                                        </span>
+                                    </td>
+
+                                    <td align="center" class="bgCommonSuperLightPart"><strong><span id="BN4">4BN</span></strong>
+                                        <input title="4BN" id="B4BN" type="checkbox" aria-labelledby="case BN4 fonc9 pause" data-field="revenusFonciers._4BN" [field]="form.revenusFonciers._4BN"></td>
+                                </tr>
+
+                                <tr>
+                                    <td colspan="2"></td>
+
+                                    <td><img alt="" src="gfx/trans.gif" width="120" height="1"></td>
+                                </tr>
+
+                                <tr>
+                                    <td>&nbsp;</td>
+
+                                    <td colspan="2">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                            <tbody><tr>
+                                                <td class="bgCommonDarkPart" valign="bottom"><img alt="" src="gfx/coi_bg_recherche_part.gif" class="display-block" width="132" height="24"></td>
+
+                                                <td class="bgCommonDarkPart" align="right"><a class="page-precedente" href="#" (click)="nav.previous($event)"><img alt="‌‌‌page précédente‌‌‌" title="‌‌‌page précédente‌‌‌" src="gfx/bt_retour_part.gif" width="90" height="24" border="0"></a></td>
+
+                                                <td class="bgCommonDarkPart" align="right"><a class="suite8" href="#" (click)="nav.next($event)"><img alt="‌‌‌page suivante‌‌‌" title="‌‌‌page suivante‌‌‌" src="gfx/bt_suite_part.gif" width="90" height="24" border="0"></a></td>
+
+                                                <td class="bgCommonDarkPart" valign="top" align="right"><img alt="" src="gfx/coi_hd_dark_part.gif" width="29" height="20" border="0"></td>
+                                            </tr>
+                                        </tbody></table>
+                                    </td>
+                                </tr>
+                            </tbody></table>
+                        </td>
+                    </tr>
+                </tbody></table>
+            </form>
+        </div>
