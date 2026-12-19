@@ -16,7 +16,10 @@ import {
 } from '../../shared/ui/form-field/form-field.component';
 import { AllocationHealthComponent } from './form/allocation-health';
 import { CampaignSectionComponent } from './form/campaign-section';
-import { CreateCampaignStateService } from './create-campaign.state';
+import {
+  CreateCampaignStateService,
+  MEDIA_OPTIONS,
+} from './create-campaign.state';
 import { Field } from '@angular/forms/signals';
 import { Router } from '@angular/router';
 
@@ -342,6 +345,35 @@ import { Router } from '@angular/router';
                     </label>
                   </div>
                 </fieldset>
+
+                <fieldset>
+                  <legend class="mb-2 text-sm font-bold">Media</legend>
+                  @for (group of mediaGroups; track group.name) {
+                    <p class="mt-2 text-xs font-bold uppercase text-gray-500">
+                      {{ group.name }}
+                    </p>
+                    <div class="grid grid-cols-2 gap-2 text-sm">
+                      @for (medium of group.options; track medium.id) {
+                        <label class="flex items-center gap-2">
+                          <input
+                            type="checkbox"
+                            [field]="createCampaignForm.media[medium.id]"
+                          />
+                          {{ medium.label }}
+                        </label>
+                      }
+                    </div>
+                  }
+                </fieldset>
+
+                <form-field class="flex-col items-start">
+                  <form-field-label>Other media</form-field-label>
+                  <input
+                    form-field-input
+                    id="otherMedia"
+                    [field]="createCampaignForm.otherMedia"
+                  />
+                </form-field>
 
                 <form-field class="flex-col items-start">
                   <form-field-label>Locations</form-field-label>
@@ -751,6 +783,13 @@ export class CreateCampaignPage {
         : 0,
     }));
   });
+
+  readonly mediaGroups = [...new Set(MEDIA_OPTIONS.map((m) => m.group))].map(
+    (name) => ({
+      name,
+      options: MEDIA_OPTIONS.filter((m) => m.group === name),
+    }),
+  );
 
   readonly selectedSegmentCount = computed(
     () =>

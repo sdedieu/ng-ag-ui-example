@@ -1,5 +1,8 @@
 import { inject } from '@angular/core';
-import { CreateCampaignStateService } from '../create-campaign/create-campaign.state';
+import {
+  CreateCampaignStateService,
+  MEDIA_OPTIONS,
+} from '../create-campaign/create-campaign.state';
 
 const percentage = {
   type: 'number',
@@ -215,6 +218,13 @@ const sneakerDraftExample = {
     tablet: true,
     connectedTv: false,
   },
+  media: Object.fromEntries(
+    MEDIA_OPTIONS.map(({ id }) => [
+      id,
+      ['instagram', 'tiktok', 'youtube', 'web'].includes(id),
+    ]),
+  ),
+  otherMedia: '',
   dayWeights: campaignOptions.dayWeights.map((day, index) => ({
     ...day,
     enabled: true,
@@ -415,6 +425,24 @@ If this draft is included in the supplied conversation and the subsequent answer
           tablet: { type: 'boolean' },
           connectedTv: { type: 'boolean' },
         },
+      },
+      media: {
+        type: 'object',
+        minProperties: 1,
+        additionalProperties: false,
+        description:
+          'Partial media selection (true = the campaign runs on this medium). Optional for launch.',
+        properties: Object.fromEntries(
+          MEDIA_OPTIONS.map(({ id, label, group }) => [
+            id,
+            { type: 'boolean', description: `${group}: ${label}` },
+          ]),
+        ),
+      },
+      otherMedia: {
+        type: 'string',
+        description:
+          'Other media not covered by the media checkboxes, comma separated. Empty when none.',
       },
       dayWeights: fixedOptionsSchema(
         campaignOptions.dayWeights,

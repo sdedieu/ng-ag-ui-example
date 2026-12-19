@@ -40,6 +40,28 @@ export interface DayPart {
   budgetShare: number;
 }
 
+export const MEDIA_OPTIONS = [
+  { id: 'tv', label: 'TV', group: 'Broadcast' },
+  { id: 'radio', label: 'Radio', group: 'Broadcast' },
+  { id: 'web', label: 'Web display', group: 'Web' },
+  { id: 'searchEngines', label: 'Search engines', group: 'Web' },
+  { id: 'facebook', label: 'Facebook', group: 'Social networks' },
+  { id: 'instagram', label: 'Instagram', group: 'Social networks' },
+  { id: 'tiktok', label: 'TikTok', group: 'Social networks' },
+  { id: 'youtube', label: 'YouTube', group: 'Social networks' },
+  { id: 'linkedin', label: 'LinkedIn', group: 'Social networks' },
+  { id: 'x', label: 'X (Twitter)', group: 'Social networks' },
+  { id: 'snapchat', label: 'Snapchat', group: 'Social networks' },
+  { id: 'pinterest', label: 'Pinterest', group: 'Social networks' },
+  { id: 'press', label: 'Press', group: 'Other media' },
+  { id: 'outdoor', label: 'Outdoor (billboards)', group: 'Other media' },
+  { id: 'cinema', label: 'Cinema', group: 'Other media' },
+  { id: 'email', label: 'Email / newsletters', group: 'Other media' },
+] as const;
+
+export type MediaId = (typeof MEDIA_OPTIONS)[number]['id'];
+export type CampaignMedia = Record<MediaId, boolean>;
+
 export interface CreateCampaignState {
   name: string;
   objective: string;
@@ -63,6 +85,8 @@ export interface CreateCampaignState {
     tablet: boolean;
     connectedTv: boolean;
   };
+  media: CampaignMedia;
+  otherMedia: string;
   dayWeights: DayWeight[];
   dayParts: DayPart[];
   priorityMode: string;
@@ -198,6 +222,10 @@ const defaultState: CreateCampaignState = {
     tablet: true,
     connectedTv: false,
   },
+  media: Object.fromEntries(
+    MEDIA_OPTIONS.map(({ id }) => [id, false]),
+  ) as CampaignMedia,
+  otherMedia: '',
   dayWeights: [
     { id: 'mon', label: 'Monday', enabled: true, weight: 16 },
     { id: 'tue', label: 'Tuesday', enabled: true, weight: 18 },
