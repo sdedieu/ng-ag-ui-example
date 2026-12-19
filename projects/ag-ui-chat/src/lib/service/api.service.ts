@@ -8,6 +8,8 @@ import { CHAT_SOCKET } from './chat-socket';
 import { ToolService } from './tool.service';
 // optional shared state support.
 import { ChatStateService } from './chat-state.service';
+// optional app-provided context.
+import { ChatContextService } from './context.service';
 
 export { CHAT_SOCKET } from './chat-socket';
 
@@ -21,6 +23,7 @@ export class ApiService {
   // Remove these optional integrations when teaching lesson 1.
   private readonly tools = inject(ToolService, { optional: true });
   private readonly state = inject(ChatStateService, { optional: true });
+  private readonly context = inject(ChatContextService, { optional: true });
 
   constructor() {
     this.socket.on('event', (event: BaseEvent, acknowledge?: (result: unknown) => void) => {
@@ -36,15 +39,11 @@ export class ApiService {
       threadId: this.threadId,
       runId: generateUUID(),
       messages: [{ id: message.messageId, role: 'user', content: message.content() }],
-      context: [],
+      context: this.context?.read() ?? [],
       tools: this.tools?.definitions() ?? [],
       state: state?.state ?? {},
       forwardedProps: {
         stateRevision: state?.stateRevision,
-        clientContext: {
-          currentDate: new Date().toLocaleDateString('en-CA'),
-          timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone,
-        },
       },
     };
     this.socket.emit('run-agent', input);

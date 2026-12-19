@@ -88,13 +88,17 @@ export function connectChat(socket: Socket, features: ChatFeatures = {}) {
           // refresh form context before every model step.
           const state = features.state;
           const stateRevision = state?.revision;
-          const context: ResponseInput = state
-            ? [{ role: 'user', content: JSON.stringify({ frontendState: state.state }) }] : [];
+          const context: ResponseInput = [
+            ...(input.context.length
+              ? [{ role: 'user' as const, content: JSON.stringify({ applicationContext: input.context }) }] : []),
+            ...(state ? [{ role: 'user' as const, content: JSON.stringify({ frontendState: state.state }) }] : []),
+          ];
           const step = await streamResponse(socket, {
             model: 'gpt-5.4-mini',
-            instructions: getAgentInstructions(input.forwardedProps?.clientContext, {
+            instructions: getAgentInstructions({
               tools: !!features.tools,
               state: !!state,
+              context: input.context.length > 0,
             }),
             input: [...context, ...messages],
             previous_response_id: previousResponseId,

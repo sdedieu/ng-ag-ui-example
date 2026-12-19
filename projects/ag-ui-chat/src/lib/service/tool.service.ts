@@ -2,11 +2,17 @@ import { computed, inject, Injectable, Injector, runInInjectionContext, signal }
 import { BaseEvent, EventType, Tool, ToolCallChunkEvent, ToolCallEndEvent } from '@ag-ui/client';
 import { ChatStateService } from './chat-state.service';
 
-export interface RegisteredTool<TArgs extends object> extends Tool {
+// A frontend tool: the consumer app owns its name, description, schema and callback.
+export interface ChatTool<TArgs extends object> extends Tool {
   parameters: Record<string, unknown>;
   loadingMessage?: string;
   // Inject dependencies synchronously; return a Promise for asynchronous work.
   action: (args: TArgs) => unknown;
+}
+
+// Typing helper: infers TArgs from the action so the tool can be declared as a plain object.
+export function defineTool<TArgs extends object>(tool: ChatTool<TArgs>): ChatTool<TArgs> {
+  return tool;
 }
 
 // tool registration and execution; independent of the chat transcript.
@@ -14,14 +20,14 @@ export interface RegisteredTool<TArgs extends object> extends Tool {
 export class ToolService {
   private readonly injector = inject(Injector);
   private readonly state = inject(ChatStateService, { optional: true });
-  private readonly tools = signal(new Map<string, RegisteredTool<Record<string, unknown>>>());
+  private readonly tools = signal(new Map<string, ChatTool<Record<string, unknown>>>());
   private readonly calls = new Map<string, { name: string; args: string }>();
   private readonly activeTool = signal('');
 
   readonly definitions = computed(() => [...this.tools().values()].map(({ action, loadingMessage, ...definition }) => definition));
   readonly loadingMessage = computed(() => this.tools().get(this.activeTool())?.loadingMessage ?? 'Loading');
 
-  register<TArgs extends object>(tool: RegisteredTool<TArgs>): void {
+  register<TArgs extends object>(tool: ChatTool<TArgs>): void {
     if (this.tools().has(tool.name)) throw new Error(`Tool already registered: ${tool.name}`);
     this.tools.update((tools) => new Map(tools).set(tool.name, {
       ...tool,
