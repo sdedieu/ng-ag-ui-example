@@ -10,6 +10,7 @@ import {
   output,
   signal,
 } from '@angular/core';
+import { DOCUMENT } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { Button } from '../ui/button';
 
@@ -259,6 +260,7 @@ export class ChatInput {
   private readonly speechRecognition = typeof window === 'undefined'
     ? undefined : window.SpeechRecognition ?? window.webkitSpeechRecognition;
   private recognition?: SpeechRecognition;
+  private readonly document = inject(DOCUMENT);
   private meter?: { stream: MediaStream; context: AudioContext; frame: number };
   private closeTimer?: ReturnType<typeof setTimeout>;
 
@@ -294,7 +296,8 @@ export class ChatInput {
     if (!this.speechRecognition || this.loading()) return;
 
     const recognition = this.recognition = new this.speechRecognition();
-    recognition.lang = navigator.language;
+    // The page language (<html lang>) is what the app chose to display; the browser's UI language is only a fallback.
+    recognition.lang = this.document.documentElement.lang || navigator.language;
     recognition.continuous = true;
     recognition.interimResults = true;
     this.speechError.set('');
