@@ -10,7 +10,7 @@ import { MsgBox } from './shared/ui/msg-box/msg-box';
   imports: [MenuGauche, MsgBox, RouterOutlet, Chat, ChatWorkingComponent],
   template: `
     <h1>
-      <span class="pos-absolute-left-10000">Calcul de l'imp&#244;t 2027 sur les revenus 2026 mod&#232;le complet</span>
+      <span class="pos-absolute-left-10000">D&#233;claration des revenus 2026</span>
     </h1>
     <div id="menugauche"><menu-gauche /></div>
     <div id="menudroite" [class.chat-open]="chatOpen()"><router-outlet /></div>
