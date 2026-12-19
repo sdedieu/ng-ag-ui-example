@@ -24,29 +24,6 @@ export class SimulateurStateService extends GenericFormStateService<SimulateurSt
     return SIMULATEUR_PAGES.filter((page) => !page.choice || rubriques[page.choice]);
   });
 
-  /**
-   * Values sent to the calculation of the official simulator, as restit() does:
-   * "1AJ" => "32000" for every filled box of the steps of the journey.
-   */
-  readonly calcul = computed(() => {
-    const state = this.state();
-    const values: Record<string, string> = {};
-    for (const page of this.journey()) {
-      if (!page.key || page.key === 'rubriques') continue;
-      const pageState = state[page.key] as unknown as Record<string, string | boolean>;
-      const meta = fieldMeta[page.key] as Record<string, { kind: string; checkedValue?: string }>;
-      for (const [name, value] of Object.entries(pageState)) {
-        const code = name.replace(/^_/, '');
-        if (meta[name].kind === 'checkbox') {
-          if (value) values[code] = meta[name].checkedValue ?? '1';
-        } else if (value !== '') {
-          values[code] = String(value);
-        }
-      }
-    }
-    return values;
-  });
-
   /** First error of a step, in the order of its inputs, like the check functions of the original. */
   firstError(page: SimulateurPageDef): PageError | null {
     if (!page.key) return null;

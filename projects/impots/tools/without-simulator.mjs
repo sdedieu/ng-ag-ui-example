@@ -7,8 +7,6 @@ const REPLACEMENTS = [
   // The "Modèle complet" sub-title table.
   [/<table[^>]*>\s*<tbody[^>]*>\s*<tr[^>]*>\s*<td[^>]*>\s*<span class="titrePagePart">\s*Modèle complet\s*<\/span>\s*<\/td>\s*<\/tr>\s*<\/tbody>\s*<\/table>\s*/g, ''],
   [/Le calcul qui va être effectué ne dépend que des\s+données que vous allez indiquer\.<br>\s*Il est purement anonyme et ne constitue en aucune façon une\s+déclaration de revenus\.<br>\s*/g, ''],
-  [/Pour simuler votre imposition, vous devez cliquer sur le bouton "calculer"\./g, 'Pour calculer votre impôt, cliquez sur le bouton "calculer".'],
-  [/lancer la simulation/g, 'calculer votre impôt'],
   [/page simuler/g, 'page suivante'],
   [/autres rubriques de cette simulation/g, 'autres rubriques de cette déclaration'],
   [/cette simulation n'en tiendra pas compte/g, "ce calcul n'en tiendra pas compte"],

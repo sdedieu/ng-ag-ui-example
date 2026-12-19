@@ -47,7 +47,6 @@ export const PAGES = [
   { id: 'p18', slug: 'outre-mer', key: 'outreMer', menu: 'm18', choice: 'charge3', cls: 'OutreMer' },
   { id: 'p20', slug: 'hauts-revenus', key: 'hautsRevenus', menu: 'm20', choice: 'pageCDHR', cls: 'HautsRevenus' },
   { id: 'pagePas', slug: 'prelevement-a-la-source', key: 'prelevementSource', menu: 'mpagePas', cls: 'PrelevementSource' },
-  { id: 'p19', slug: 'calcul', key: null, menu: 'm19', cls: 'Calcul' },
 ];
 
 // ---------------------------------------------------------------- inputs
@@ -157,9 +156,11 @@ function transform(root, stateKey, fields) {
       if (hasClass(node, 'page-precedente')) {
         setAttr(node, 'href', '#');
         setAttr(node, '(click)', 'nav.previous($event)');
-      } else if (cls === 'suite19') {
+      } else if (cls === 'suitePAS') {
+        // Last step: "Valider" instead of the "suite" image (the calculation step p19 is not generated).
         setAttr(node, 'href', '#');
-        setAttr(node, '(click)', 'nav.calculer($event)');
+        setAttr(node, '(click)', 'nav.valider($event)');
+        node.childNodes = [{ nodeName: '#text', value: 'Valider', parentNode: node }];
       } else if (cls && /^suite/.test(cls)) {
         setAttr(node, 'href', '#');
         setAttr(node, '(click)', 'nav.next($event)');

@@ -36,5 +36,4 @@ export const SIMULATEUR_PAGES: SimulateurPageDef[] = [
   { id: 'p18', slug: 'outre-mer', key: 'outreMer', choice: 'charge3', load: async () => (await import('./pages/outre-mer/outre-mer')).OutreMerPage },
   { id: 'p20', slug: 'hauts-revenus', key: 'hautsRevenus', choice: 'pageCDHR', load: async () => (await import('./pages/hauts-revenus/hauts-revenus')).HautsRevenusPage },
   { id: 'pagePas', slug: 'prelevement-a-la-source', key: 'prelevementSource', load: async () => (await import('./pages/prelevement-a-la-source/prelevement-a-la-source')).PrelevementSourcePage },
-  { id: 'p19', slug: 'calcul', key: null, load: async () => (await import('./pages/calcul/calcul')).CalculPage },
 ];

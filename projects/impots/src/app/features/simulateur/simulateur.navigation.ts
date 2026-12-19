@@ -6,8 +6,6 @@ import { MsgBoxService } from '../../shared/ui/msg-box/msg-box.service';
 import { SIMULATEUR_PAGES } from './simulateur.pages';
 import { SimulateurStateService } from './simulateur.state';
 
-/** Address of the calculation of the official simulator (restit() in calc_complet.js). */
-export const CALCUL_URL = 'https://simulateur-ir-ifi.impots.gouv.fr/cgi-bin/calc-2027.cgi';
 const RECHERCHE = 'Rechercher dans le formulaire (raccourci touche Alt + J)';
 
 /**
@@ -60,23 +58,17 @@ export class SimulateurNavigation {
     this.go(0);
   }
 
-  /** Sends the boxes to the calculation of the official simulator, in a new tab. */
-  calculer(event: Event): void {
+  /** Last step: checks every step of the journey, shows the first error on its page, or confirms. */
+  valider(event: Event): void {
     event.preventDefault();
-    const formulaire = document.createElement('form');
-    formulaire.method = 'POST';
-    formulaire.action = CALCUL_URL;
-    formulaire.target = '_blank';
-    for (const [name, value] of Object.entries(this._state.calcul())) {
-      const input = document.createElement('input');
-      input.type = 'hidden';
-      input.name = name;
-      input.value = value;
-      formulaire.appendChild(input);
+    const journey = this._state.journey();
+    const index = journey.findIndex((page) => this._state.firstError(page));
+    if (index === -1) {
+      this._msgBox.open('Votre déclaration a été validée.');
+      return;
     }
-    document.body.appendChild(formulaire);
-    formulaire.submit();
-    formulaire.remove();
+    const error = this._state.firstError(journey[index])!;
+    this.go(index).then(() => this._msgBox.open(error.message, error.focus));
   }
 
   scrollTo(event: Event, anchor: string): void {
@@ -115,9 +107,10 @@ export class SimulateurNavigation {
     (window as Window & { find?: (text: string) => boolean }).find?.(text);
   }
 
-  private go(index: number): void {
+  private async go(index: number): Promise<void> {
     const page = this._state.journey()[index];
     if (!page) return;
-    this._router.navigate(['/', page.slug]).then(() => document.getElementById('menudroite')?.scrollTo(0, 0));
+    await this._router.navigate(['/', page.slug]);
+    document.getElementById('menudroite')?.scrollTo(0, 0);
   }
 }
