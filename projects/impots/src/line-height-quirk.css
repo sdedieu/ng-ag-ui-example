@@ -1,0 +1,10 @@
+/*
+ * The official page renders in "almost standards" mode (XHTML 1.0 Transitional doctype):
+ * a line box only gets the strut of an element that holds text itself, so cells with
+ * only images have no gap under them and small text keeps small lines.
+ * index.html uses <!DOCTYPE html>, so tools/generate-pages.mjs marks the templates and
+ * these rules rebuild that behaviour. Loaded after styles.css, as on the checked page.
+ */
+.lq { line-height: 0; }
+.lq > :not(.lq), .lqs { line-height: normal; }
+.lq0 { font-size: 0; }

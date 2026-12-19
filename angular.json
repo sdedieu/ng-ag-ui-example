@@ -187,7 +187,8 @@
               }
             ],
             "styles": [
-              "projects/impots/src/styles.css"
+              "projects/impots/src/styles.css",
+              "projects/impots/src/line-height-quirk.css"
             ]
           },
           "configurations": {
@@ -243,7 +244,8 @@
               }
             ],
             "styles": [
-              "projects/impots/src/styles.css"
+              "projects/impots/src/styles.css",
+              "projects/impots/src/line-height-quirk.css"
             ]
           }
         }
