@@ -4,8 +4,8 @@ import {
   computed,
   input,
 } from '@angular/core';
-import { Message, MessageStatus } from '../../shared/models/message';
-import { Loading } from '../../shared/ui/loading/loading';
+import { Message, MessageStatus } from '../models/message';
+import { Loading } from '../ui/loading';
 import { MarkdownComponent } from 'ngx-markdown';
 
 @Component({

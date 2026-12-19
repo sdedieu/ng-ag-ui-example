@@ -4,7 +4,7 @@ import {
   input,
 } from '@angular/core';
 import { ChatMessage } from './chat-message';
-import { Message } from '../../shared/models/message';
+import { Message } from '../models/message';
 
 @Component({
   selector: 'chat-messages-container',

@@ -1,6 +1,6 @@
 import { TextMessageChunkEvent, ToolCallChunkEvent } from '@ag-ui/client';
 import { computed, signal, WritableSignal } from '@angular/core';
-import { generateUUID } from '../utils/uuid';
+import { generateUUID } from './uuid';
 
 export enum MessageStatus {
   SENDING = 'sending',

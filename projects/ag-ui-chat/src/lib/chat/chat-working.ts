@@ -4,11 +4,9 @@ import {
   inject,
   signal,
 } from '@angular/core';
-import { ChatService } from './chat.service';
-
-import { ToolService } from './tool.service';
-
-import { Loading } from '../../shared/ui/loading/loading';
+import { ChatService } from '../service/chat.service';
+import { ToolService } from '../service/tool.service';
+import { Loading } from '../ui/loading';
 
 @Component({
   selector: 'chat-working',
@@ -25,7 +23,5 @@ import { Loading } from '../../shared/ui/loading/loading';
 export class ChatWorkingComponent {
   private readonly _chatService = inject(ChatService);
   readonly isLoading = this._chatService.isLoading;
-
   readonly loadingMessage = inject(ToolService, { optional: true })?.loadingMessage ?? signal('Loading');
-
 }

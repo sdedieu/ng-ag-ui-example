@@ -9,7 +9,7 @@ import {
   takeUntil,
   takeWhile,
 } from 'rxjs';
-import { UserMessage } from '../models/message';
+import { UserMessage } from 'ag-ui-chat';
 import {
   MOCK_CHANGE_BG_EVENTS,
   MOCK_CHANGE_CAMPAIGN_CREATION_FORM_STATE_MESSAGES,
