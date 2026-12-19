@@ -1,8 +1,10 @@
 import { navigationTool } from 'ag-ui-chat';
+import { routes } from '../../app.routes';
 
 export const ROUTER_NAVIGATE_TOOL = navigationTool({
-  description:
-    'Navigate to a different route. There is two different routes: "dashboard" and "settings". "dashboard" should be chosen if user ask to go dashboard or default. "settings" should be chosen if user asks to be bring in its settings',
-  routeDescription: 'The route. Prefer dashboard. Only use when asked.',
+  description: 'Navigate to another page of the application. Only use when asked.',
+  // Read from the router config so a new page is offered without editing this tool.
+  routes: routes.filter((route) => route.path && !route.redirectTo).map((route) => `/${route.path}`),
+  routeDescription: 'The page url. Use /dashboard by default.',
   loadingMessage: 'Performing router navigation',
 });
