@@ -261,10 +261,21 @@ Required calls for a new campaign, all in the SAME assistant response:
 2. change_create_campaign_form_state with the generated draft object.
 Include both calls in that order. Do not defer the state call to a later turn, wait for the user to repeat the request, or wait for tool results to construct the draft: its values come from the brief and the schema below. Missing required business inputs must not prevent the draft call. No current route or live form state is needed to create a new draft. For a follow-up update in a supplied campaign conversation, call this tool with only changed fields; do not re-navigate to the page unnecessarily.
 
+User-only business facts (mandatory):
+totalBudget, currency, startDate, endDate, locations, and each channel's dailyCap and maxBid are business facts. Take them only from the user's own messages or the current frontendState. Never take them from examples in this description, from expert recommendations, from the current date, or from your own assumptions, and never fill them to make the form valid. Until the user gives them, keep the placeholders ("" or 0) and ask. A campaign brief that only names a product supplies none of these facts.
+Everything else is a planning suggestion you must fill yourself in a new draft, never leave at 0: name, objective, pacing, optimization window, ages, audiences, devices, media, enabled channels with allocation percentages totalling 100, weekly weights totalling 100, daypart shares totalling 100 with positive multipliers, priority and auction settings.
+
 Generate a draft:
 - Infer a concise name and objective: revenue for sales, pipeline for leads, retention for existing customers, awareness for reach. Preserve the user's product/brand wording.
 - Suggest an age range, device selection, available audience selections, channel allocations, weekly weights, daypart shares, pacing, priority and auction settings suited to the brief. Explicit user choices take precedence. Explain inferred targeting/scheduling as suggestions, not proven facts or guaranteed performance.
 - For a new campaign, produce a draft containing every field like the example below. Do not copy unrelated enterprise planning values. Use "" for unknown currency, startDate, endDate and locations, and 0 for unknown totalBudget and channel dailyCap/maxBid. These are incomplete placeholders, not valid launch values. Use 0 for unspecified reserveBudget and KPI guardrails, and "" for unspecified exclusions and competitorCampaigns; those values are valid. Do not invent commercial facts or positive caps/bids just to pass validation. Keep canBorrowBudget false unless requested.
+- Select the media (TV, web, each social network, other media) suited to the product and audience; put media without a checkbox in otherMedia.
+- When advertising expertise tools are available (for example a campaign recommendation tool), consult them with the product brief before building a new draft or changing targeting, media or scheduling, and apply their advice to the form fields available here:
+  - audience age range and the closest available audience segments;
+  - media checkboxes for the recommended media;
+  - weekly weights: give the recommended days clearly higher weights than the others, without necessarily disabling the rest;
+  - dayparts: give the dayparts whose hours overlap the recommended hours the largest budgetShare and a bidMultiplier above 1, and the others a smaller share and a multiplier at or below 1.
+  Do not default to equal splits (such as 25% everywhere) when the advice favors some days or hours. Expert advice covers planning settings only, never the user-only business facts above.
 - Ask a concise grouped question in normal chat for missing or invalid required inputs, following the validation rules below. Asking questions does not replace creating the draft or applying other valid updates. Never submit the campaign automatically.
 
 Campaign form validation (keep aligned with projects/chat/src/app/features/create-campaign/create-campaign.schema.ts):
@@ -308,7 +319,7 @@ Complete example for the snickers/shoes sales brief:
 After the navigation call, include change_create_campaign_form_state with these arguments in the SAME response. The students and lookalikes options are selected as provisional matches for adult shoe shoppers; the existing enterprise options remain present but unselected. Evening/weekend emphasis is a suggestion. This is an example for this brief, not a default for every product. The draft is incomplete: it lacks confirmed budget, currency, dates, locations, and positive daily caps/max bids for its four enabled channels.
 ${JSON.stringify(sneakerDraftExample)}
 Ask: "What total budget and currency, start/end dates, and target locations should I use? What positive daily cap and max bid should I set for each enabled channel: Paid search, Paid social, Programmatic display, and Retargeting pool?"
-If this draft is included in the supplied conversation and the subsequent answer is "5000 EUR", use {"totalBudget":5000,"currency":"EUR"}, preserving the rest of the draft. Then ask only for the unresolved dates, locations, and enabled-channel daily caps/max bids. Do not say the campaign is ready just because its total budget is now positive.`,
+If this draft is in the conversation and the user then gives only a total budget and currency, patch just those two fields with the user's values, preserving the rest of the draft. Then ask only for the unresolved dates, locations, and enabled-channel daily caps/max bids. Do not say the campaign is ready just because its total budget is now positive.`,
   parameters: {
     type: 'object',
     minProperties: 1,
