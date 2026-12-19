@@ -32,8 +32,10 @@ export function navigationTool(options: NavigationToolOptions): ChatTool<{ route
     loadingMessage: options.loadingMessage,
     action: async ({ route }) => {
       const router = inject(Router);
-      if (options.routes && !options.routes.includes(route)) throw new Error(`Unknown route: ${route}`);
-      if (!(await router.navigateByUrl(route)) && !router.isActive(route, {
+      // Models drop or add the leading slash whatever the enum says: compare absolute urls.
+      const url = absolute(route);
+      if (options.routes && !options.routes.map(absolute).includes(url)) throw new Error(`Unknown route: ${route}`);
+      if (!(await router.navigateByUrl(url)) && !router.isActive(url, {
         paths: 'exact', queryParams: 'exact', fragment: 'exact', matrixParams: 'exact',
       })) {
         throw new Error('Navigation did not complete');
@@ -41,4 +43,8 @@ export function navigationTool(options: NavigationToolOptions): ChatTool<{ route
       return { status: 'success' };
     },
   };
+}
+
+function absolute(route: string): string {
+  return route.startsWith('/') ? route : `/${route}`;
 }
