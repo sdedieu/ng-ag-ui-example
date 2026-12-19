@@ -1,6 +1,6 @@
 import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
-import { ApiService, CHAT_SOCKET, ChatStateService, ToolService } from 'ag-ui-chat';
+import { ApiService, CHAT_SOCKET, ChatContextService, ChatStateService, ToolService } from 'ag-ui-chat';
 import { App } from './app';
 
 describe('App', () => {
@@ -14,6 +14,7 @@ describe('App', () => {
         ApiService,
         ToolService,
         ChatStateService,
+        ChatContextService,
       ],
     }).compileComponents();
   });
