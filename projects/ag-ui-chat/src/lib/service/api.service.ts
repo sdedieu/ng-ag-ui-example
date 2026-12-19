@@ -2,7 +2,7 @@ import { inject, Injectable } from '@angular/core';
 import { BaseEvent, RunAgentInput } from '@ag-ui/client';
 import { Subject } from 'rxjs';
 import { UserMessage } from '../models/message';
-import { generateUUID } from '../utils/uuid';
+import { generateUUID } from '../models/uuid';
 import { CHAT_SOCKET } from './chat-socket';
 
 export { CHAT_SOCKET } from './chat-socket';

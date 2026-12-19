@@ -1,7 +1,7 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { ChatMessagesContainer } from './chat-messages-container';
 import { ChatInput } from './chat-input';
-import { ChatService } from './chat.service';
+import { ChatService } from '../service/chat.service';
 
 @Component({
   selector: 'chat',

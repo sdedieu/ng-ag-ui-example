@@ -12,9 +12,9 @@ import {
   Message,
   MessageStatus,
   UserMessage,
-} from '../../shared/models/message';
+} from '../models/message';
 
-import { ApiService } from '../../shared/service/api.service';
+import { ApiService } from './api.service';
 
 @Injectable({ providedIn: 'root' })
 export class ChatService {

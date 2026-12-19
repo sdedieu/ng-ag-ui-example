@@ -1,9 +1,8 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { Sidenav } from './shared/ui/sidenav/sidenav.component';
 import { AppearanceService } from './shared/service/appearance.service';
-import { Chat } from './features/chat/chat';
+import { Chat, ChatWorkingComponent } from 'ag-ui-chat';
 import { PageLayout } from './shared/components/page-layout';
-import { ChatWorkingComponent } from './features/chat/chat-working';
 
 @Component({
   selector: 'app-root',
