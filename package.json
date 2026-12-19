@@ -19,7 +19,7 @@
     "impots:watch": "ng build impots --watch --configuration development",
     "impots:test": "ng test impots",
     "impots:generate": "node projects/impots/tools/generate-pages.mjs",
-    "all:dev": "concurrently --kill-others \"npm run chat:start\" \"npm run backend:build && npm run backend:start\"",
+    "all:dev": "concurrently --kill-others \"npm run chat:start\" \"npm run supermarket-drive:start\" \"npm run impots:start\" \"npm run backend:build && npm run backend:start\"",
     "all:build": "npm run chat:build && npm run supermarket-drive:build && npm run impots:build && npm run backend:build"
   },
   "private": true,

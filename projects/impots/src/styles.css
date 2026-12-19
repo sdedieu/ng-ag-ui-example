@@ -1,3 +1,14 @@
+/* Tailwind for the chat panel only: no preflight, so the official page styles stay untouched. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@plugin "@tailwindcss/typography";
+@layer base {
+  #assistant { font: 14px sans-serif; }
+  #assistant *, #assistant ::before, #assistant ::after { box-sizing: border-box; }
+  #assistant textarea, #assistant button { font: inherit; border: 0; background: none; }
+}
+
 /* Styles of the official simulator (styles_menu.css then styles.css), image paths moved to /gfx. */
 .menuPrincipal { 
 	font-size : 12pt; 
@@ -149,6 +160,10 @@ div#menudroite
 	right:0px;
 	outline:none;
 }
+
+div#menudroite.chat-open { right: 27rem; }
+/* Keep the closed-panel width (viewport minus the left menu) so the fluid tables do not reflow; scroll instead. */
+div#menudroite.chat-open > :not(router-outlet) { display: block; height: 100%; min-width: calc(100vw - 160px); }
 
 B		{ font-weight: bold; }
 STRONG	{ font-weight: bold; }
