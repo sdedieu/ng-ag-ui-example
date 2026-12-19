@@ -2,12 +2,13 @@ import { EventType, RunAgentInput } from '@ag-ui/client';
 import type { ResponseInput } from 'openai/resources/responses/responses';
 import type { Socket } from 'socket.io';
 import type { AgentStep } from './chat';
+import type { McpTools } from './mcp';
 
 type Respond = (messages: ResponseInput, previousResponseId?: string) => Promise<AgentStep>;
 const MAX_AGENT_STEPS = 10;
 
-// tool schemas, frontend execution, and continuation after tool results.
-export function connectTools(socket: Socket) {
+// tool schemas, frontend or MCP execution, and continuation after tool results.
+export function connectTools(socket: Socket, mcp?: McpTools) {
   function validate(input: RunAgentInput): void {
     if (new Set(input.tools.map((tool) => tool.name)).size !== input.tools.length ||
       !input.tools.every((tool) => /^[a-zA-Z0-9_-]{1,64}$/.test(tool.name) &&
@@ -18,10 +19,14 @@ export function connectTools(socket: Socket) {
 
   function requestOptions(input: RunAgentInput) {
     return {
-      tools: input.tools.map((tool) => ({
-        type: 'function' as const, name: tool.name, description: tool.description,
-        parameters: tool.parameters, strict: false,
-      })),
+      tools: [
+        // MCP tools win a name clash: the frontend could not run the call the backend intercepts.
+        ...input.tools.filter((tool) => !mcp?.has(tool.name)).map((tool) => ({
+          type: 'function' as const, name: tool.name, description: tool.description,
+          parameters: tool.parameters, strict: false,
+        })),
+        ...(mcp?.tools ?? []),
+      ],
       parallel_tool_calls: false,
     };
   }
@@ -35,6 +40,12 @@ export function connectTools(socket: Socket) {
       const results: ResponseInput = [];
       for (const call of calls) {
         console.log('📨 Agent:', { tool: call.name, arguments: call.arguments });
+        if (mcp?.has(call.name)) {
+          const result = await mcp.call(call.name, call.arguments);
+          console.log('🧠 MCP:', { tool: call.name, result });
+          results.push({ type: 'function_call_output', call_id: call.call_id, output: JSON.stringify(result) });
+          continue;
+        }
         // only present when shared state support is connected.
         if (step.stateRevision !== undefined) socket.emit('event', {
           type: EventType.CUSTOM, name: 'tool-state-version',
@@ -53,5 +64,5 @@ export function connectTools(socket: Socket) {
     }
   }
 
-  return { validate, requestOptions, continueRun };
+  return { validate, requestOptions, continueRun, instructions: mcp?.instructions ?? '' };
 }

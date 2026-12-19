@@ -3,7 +3,7 @@
 {
   "extends": "../../tsconfig.json",
   "compilerOptions": {
-    "module": "CommonJS",
+    "module": "node16",
     "rootDir": "./src",
     "outDir": "../../dist/chat-backend",
     "strict": true,

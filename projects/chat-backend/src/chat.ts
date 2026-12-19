@@ -99,7 +99,7 @@ export function connectChat(socket: Socket, features: ChatFeatures = {}) {
               tools: !!features.tools,
               state: !!state,
               context: input.context.length > 0,
-            }),
+            }) + (features.tools?.instructions ?? ''),
             input: [...context, ...messages],
             previous_response_id: previousResponseId,
             store: true,
